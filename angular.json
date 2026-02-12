@@ -31,6 +31,11 @@
               },
               {
                 "glob": "**/*",
+                "input": "src/assets",
+                "output": "/assets"
+              },
+              {
+                "glob": "**/*",
                 "input": "node_modules/govuk-frontend/dist/govuk/assets",
                 "output": "/assets"
               }
