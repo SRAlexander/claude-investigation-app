@@ -18,10 +18,10 @@ export class SkillDefinitionService {
   constructor(private http: HttpClient) {}
 
   /**
-   * Load skill definitions from assets/config/skill-definitions.json
+   * Load skill definitions from assets/config/sfia-9-skills.json
    */
   loadDefinitions(): Observable<SkillDefinitionsConfig> {
-    return this.http.get<SkillDefinitionsConfig>('/assets/config/skill-definitions.json').pipe(
+    return this.http.get<SkillDefinitionsConfig>('/assets/config/sfia-9-skills.json').pipe(
       tap(config => {
         this.definitions.set(config.categories);
         this.loaded.set(true);
