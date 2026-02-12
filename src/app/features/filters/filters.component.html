@@ -1,0 +1,121 @@
+<div class="filters-container">
+  <div class="govuk-form-group">
+    <div class="filter-header">
+      <h2 class="govuk-heading-m">Filter skills</h2>
+      <button
+        type="button"
+        class="govuk-button govuk-button--secondary filter-toggle"
+        (click)="toggleExpanded()"
+        [attr.aria-expanded]="isExpanded()"
+        aria-controls="filter-content">
+        {{ isExpanded() ? 'Hide filters' : 'Show filters' }}
+      </button>
+    </div>
+
+    <div id="filter-content" [class.filter-content-collapsed]="!isExpanded()"  class="filter-content">
+
+    <!-- Category filter -->
+    <div class="govuk-form-group">
+      <label class="govuk-label govuk-label--s" for="category-filter">
+        Category
+      </label>
+      <select
+        class="govuk-select"
+        id="category-filter"
+        name="category"
+        [(ngModel)]="selectedCategory"
+        (change)="onCategoryChange()">
+        <option value="">All categories</option>
+        <option *ngFor="let category of categories()" [value]="category.id">
+          {{ category.name }}
+        </option>
+      </select>
+    </div>
+
+    <!-- Level filter -->
+    <div class="govuk-form-group">
+      <fieldset class="govuk-fieldset">
+        <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
+          SFIA Level
+          <span class="govuk-hint" *ngIf="getSelectedLevelCount() > 0">
+            ({{ getSelectedLevelCount() }} selected)
+          </span>
+        </legend>
+        <div class="govuk-checkboxes govuk-checkboxes--small" data-module="govuk-checkboxes">
+          <div class="govuk-checkboxes__item" *ngFor="let level of levels">
+            <input
+              class="govuk-checkboxes__input"
+              [id]="'level-' + level"
+              type="checkbox"
+              [checked]="isLevelSelected(level)"
+              (change)="onLevelToggle(level)">
+            <label class="govuk-label govuk-checkboxes__label" [for]="'level-' + level">
+              Level {{ level }}
+            </label>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <!-- Status filter -->
+    <div class="govuk-form-group">
+      <fieldset class="govuk-fieldset">
+        <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">
+          Acquisition status
+        </legend>
+        <div class="govuk-radios govuk-radios--small" data-module="govuk-radios">
+          <div class="govuk-radios__item">
+            <input
+              class="govuk-radios__input"
+              id="status-all"
+              name="status"
+              type="radio"
+              [value]="StatusFilter.All"
+              [(ngModel)]="selectedStatus"
+              (change)="onStatusChange()">
+            <label class="govuk-label govuk-radios__label" for="status-all">
+              All skills
+            </label>
+          </div>
+          <div class="govuk-radios__item">
+            <input
+              class="govuk-radios__input"
+              id="status-acquired"
+              name="status"
+              type="radio"
+              [value]="StatusFilter.Acquired"
+              [(ngModel)]="selectedStatus"
+              (change)="onStatusChange()">
+            <label class="govuk-label govuk-radios__label" for="status-acquired">
+              Acquired only
+            </label>
+          </div>
+          <div class="govuk-radios__item">
+            <input
+              class="govuk-radios__input"
+              id="status-missing"
+              name="status"
+              type="radio"
+              [value]="StatusFilter.Missing"
+              [(ngModel)]="selectedStatus"
+              (change)="onStatusChange()">
+            <label class="govuk-label govuk-radios__label" for="status-missing">
+              Not acquired
+            </label>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <!-- Clear filters button -->
+    <div class="govuk-form-group" *ngIf="filterService.hasActiveFilters()">
+      <button
+        type="button"
+        class="govuk-button govuk-button--secondary"
+        (click)="clearFilters()">
+        Clear filters
+      </button>
+    </div>
+    </div>
+  </div>
+</div>

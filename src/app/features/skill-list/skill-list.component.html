@@ -1,0 +1,164 @@
+<div class="govuk-width-container">
+  <!-- Loading state -->
+  <div *ngIf="isLoading()" class="govuk-!-padding-top-6 govuk-!-padding-bottom-6">
+    <p class="govuk-body">Loading skill definitions...</p>
+  </div>
+
+  <!-- Error state -->
+  <div *ngIf="error()" class="govuk-error-summary" data-module="govuk-error-summary">
+    <div role="alert">
+      <h2 class="govuk-error-summary__title">There is a problem</h2>
+      <div class="govuk-error-summary__body">
+        <p class="govuk-body">{{ error() }}</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skills list -->
+  <div *ngIf="!isLoading() && !error()">
+    <!-- Progress summary -->
+    <div class="govuk-panel govuk-panel--confirmation govuk-!-margin-bottom-6" *ngIf="hasAcquiredSkills()">
+      <h2 class="govuk-panel__title">Skills Progress</h2>
+      <div class="govuk-panel__body">
+        <strong>{{ progressService.acquiredCount() }}</strong>
+        skill{{ progressService.acquiredCount() === 1 ? '' : 's' }} acquired
+      </div>
+    </div>
+
+    <!-- Filter results info -->
+    <div class="govuk-body govuk-!-margin-bottom-4" *ngIf="filterService.hasActiveFilters()">
+      <strong>{{ visibleSkillsCount() }}</strong> skill{{ visibleSkillsCount() === 1 ? '' : 's' }} match your filters
+    </div>
+
+    <!-- Categories -->
+    <div *ngFor="let category of filteredCategories(); trackBy: trackByCategory" class="govuk-!-margin-bottom-8">
+      <h2 class="govuk-heading-l">{{ category.name }}</h2>
+
+      <!-- Skills in category -->
+      <div *ngFor="let skill of category.skills; trackBy: trackBySkill" class="govuk-!-margin-bottom-6">
+        <h3 class="govuk-heading-m">
+          {{ skill.name }}
+          <span class="govuk-caption-m">{{ skill.code }}</span>
+        </h3>
+
+        <!-- Skill levels -->
+        <div class="skill-levels">
+          <div *ngFor="let skillLevel of skill.levels; trackBy: trackByLevel"
+               class="govuk-form-group govuk-!-margin-bottom-4">
+
+            <div class="govuk-checkboxes" data-module="govuk-checkboxes">
+              <div class="govuk-checkboxes__item">
+                <input
+                  class="govuk-checkboxes__input"
+                  [id]="getCheckboxId(skill.code, skillLevel.level)"
+                  type="checkbox"
+                  [checked]="isSkillAcquired(skill.code, skillLevel.level)"
+                  (change)="onCheckboxChange($event, skill.code, skillLevel.level)">
+                <label
+                  class="govuk-label govuk-checkboxes__label"
+                  [for]="getCheckboxId(skill.code, skillLevel.level)">
+                  <strong>Level {{ skillLevel.level }}</strong>
+                </label>
+                <div class="govuk-hint govuk-checkboxes__hint">
+                  {{ skillLevel.description }}
+                </div>
+              </div>
+            </div>
+
+            <!-- Display acquired skill details -->
+            <div *ngIf="isSkillAcquired(skill.code, skillLevel.level) && !isEditing(skill.code, skillLevel.level)"
+                 class="skill-details govuk-!-margin-top-3">
+              <div class="govuk-inset-text">
+                <p class="govuk-body-s govuk-!-margin-bottom-1">
+                  <strong>Acquired:</strong> {{ formatDate(getProgress(skill.code, skillLevel.level)?.dateAcquired) }}
+                </p>
+                <p class="govuk-body-s govuk-!-margin-bottom-2" *ngIf="getProgress(skill.code, skillLevel.level)?.evidence">
+                  <strong>Evidence:</strong> {{ getProgress(skill.code, skillLevel.level)?.evidence }}
+                </p>
+                <button
+                  type="button"
+                  class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0"
+                  (click)="startEditing(skill.code, skillLevel.level)">
+                  Edit
+                </button>
+              </div>
+            </div>
+
+            <!-- Edit/Add form -->
+            <div *ngIf="isEditing(skill.code, skillLevel.level)" class="skill-edit-form govuk-!-margin-top-3">
+              <div class="govuk-inset-text">
+                <h4 class="govuk-heading-s">
+                  {{ editingSkill()?.isNew ? 'Add skill details' : 'Edit skill details' }}
+                </h4>
+
+                <!-- Date acquired -->
+                <div class="govuk-form-group">
+                  <label class="govuk-label" [for]="'date-' + skill.code + '-' + skillLevel.level">
+                    Date acquired
+                  </label>
+                  <div class="govuk-hint">
+                    For example, 27 3 2024
+                  </div>
+                  <input
+                    class="govuk-input govuk-input--width-10"
+                    [id]="'date-' + skill.code + '-' + skillLevel.level"
+                    name="dateAcquired"
+                    type="date"
+                    [(ngModel)]="editingSkill()!.dateAcquired">
+                </div>
+
+                <!-- Evidence -->
+                <div class="govuk-form-group">
+                  <label class="govuk-label" [for]="'evidence-' + skill.code + '-' + skillLevel.level">
+                    Evidence (optional)
+                  </label>
+                  <div class="govuk-hint">
+                    Describe how you demonstrated this skill. Include projects, responsibilities, or achievements.
+                  </div>
+                  <textarea
+                    class="govuk-textarea"
+                    [id]="'evidence-' + skill.code + '-' + skillLevel.level"
+                    name="evidence"
+                    rows="4"
+                    [(ngModel)]="editingSkill()!.evidence"></textarea>
+                </div>
+
+                <!-- Action buttons -->
+                <div class="govuk-button-group">
+                  <button
+                    type="button"
+                    class="govuk-button"
+                    (click)="saveSkill()">
+                    Save
+                  </button>
+                  <button
+                    type="button"
+                    class="govuk-button govuk-button--secondary"
+                    (click)="cancelEditing()">
+                    Cancel
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <hr class="govuk-section-break govuk-section-break--m govuk-section-break--visible">
+      </div>
+    </div>
+
+    <!-- Empty state - no skills in config -->
+    <div *ngIf="categories().length === 0" class="govuk-!-padding-top-6">
+      <p class="govuk-body">No skills found in the configuration.</p>
+    </div>
+
+    <!-- Empty state - no skills match filters -->
+    <div *ngIf="categories().length > 0 && filteredCategories().length === 0" class="govuk-!-padding-top-6">
+      <div class="govuk-inset-text">
+        <p class="govuk-body">No skills match your current filters.</p>
+        <p class="govuk-body">Try adjusting your filters or <a href="#" class="govuk-link" (click)="filterService.clearFilters(); $event.preventDefault()">clear all filters</a>.</p>
+      </div>
+    </div>
+  </div>
+</div>

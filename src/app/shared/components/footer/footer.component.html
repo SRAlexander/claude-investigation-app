@@ -1,0 +1,114 @@
+<footer class="govuk-footer" role="contentinfo">
+  <!-- Success notification -->
+  <div *ngIf="notification() && notification()!.type === 'success'"
+       class="govuk-notification-banner govuk-notification-banner--success"
+       role="alert"
+       aria-labelledby="success-banner-title"
+       data-module="govuk-notification-banner">
+    <div class="govuk-notification-banner__header">
+      <h2 class="govuk-notification-banner__title" id="success-banner-title">
+        Success
+      </h2>
+    </div>
+    <div class="govuk-notification-banner__content">
+      <h3 class="govuk-notification-banner__heading">
+        {{ notification()!.title }}
+      </h3>
+      <p class="govuk-body">{{ notification()!.message }}</p>
+      <button type="button" class="govuk-button govuk-button--secondary" (click)="dismissNotification()">
+        Dismiss
+      </button>
+    </div>
+  </div>
+
+  <!-- Error notification -->
+  <div *ngIf="notification() && notification()!.type === 'error'"
+       class="govuk-error-summary"
+       data-module="govuk-error-summary">
+    <div role="alert">
+      <h2 class="govuk-error-summary__title">{{ notification()!.title }}</h2>
+      <div class="govuk-error-summary__body">
+        <p class="govuk-body">{{ notification()!.message }}</p>
+        <button type="button" class="govuk-button govuk-button--secondary" (click)="dismissNotification()">
+          Dismiss
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Import confirmation dialog -->
+  <div *ngIf="showImportDialog()" class="import-dialog-overlay" (click)="cancelImport()">
+    <div class="import-dialog govuk-!-padding-4" (click)="$event.stopPropagation()">
+      <h2 class="govuk-heading-l">Import progress data</h2>
+
+      <div class="govuk-inset-text">
+        <p class="govuk-body">
+          <strong>{{ importStats()?.total || 0 }}</strong> skill{{ importStats()?.total === 1 ? '' : 's' }} ready to import
+        </p>
+        <p class="govuk-body-s" *ngIf="importStats()">
+          {{ importStats()!.new }} new • {{ importStats()!.updated }} updates
+        </p>
+      </div>
+
+      <div class="govuk-form-group">
+        <fieldset class="govuk-fieldset">
+          <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">
+            How would you like to import this data?
+          </legend>
+          <div class="govuk-radios" data-module="govuk-radios">
+            <div class="govuk-radios__item">
+              <p class="govuk-body">
+                <strong>Merge with existing data</strong><br>
+                <span class="govuk-hint">Keep your current progress and add or update skills from the import file. Recommended for most users.</span>
+              </p>
+            </div>
+            <div class="govuk-radios__item">
+              <p class="govuk-body">
+                <strong>Replace all existing data</strong><br>
+                <span class="govuk-hint govuk-error-message">⚠️ This will delete all your current progress and replace it with the imported data.</span>
+              </p>
+            </div>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="govuk-button-group">
+        <button type="button" class="govuk-button" (click)="confirmImport(false)">
+          Merge
+        </button>
+        <button type="button" class="govuk-button govuk-button--warning" (click)="confirmImport(true)">
+          Replace all
+        </button>
+        <button type="button" class="govuk-button govuk-button--secondary" (click)="cancelImport()">
+          Cancel
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export/Import buttons -->
+  <div class="govuk-width-container">
+    <div class="govuk-footer__meta">
+      <div class="govuk-footer__meta-item">
+        <h2 class="govuk-heading-m">Data management</h2>
+        <p class="govuk-body">Export your progress to back up your data, or import progress from a previous export.</p>
+
+        <div class="govuk-button-group">
+          <button type="button" class="govuk-button govuk-button--secondary" (click)="onExport()">
+            Export progress
+          </button>
+
+          <label for="import-file" class="govuk-button govuk-button--secondary" style="margin: 0;">
+            Import progress
+          </label>
+          <input
+            type="file"
+            id="import-file"
+            class="visually-hidden"
+            accept=".json"
+            (change)="onFileSelected($event)">
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

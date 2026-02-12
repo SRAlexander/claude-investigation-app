@@ -1,9 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { SkillListComponent } from './features/skill-list/skill-list.component';
+import { FiltersComponent } from './features/filters/filters.component';
+import { FooterComponent } from './shared/components/footer/footer.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, SkillListComponent, FiltersComponent, FooterComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

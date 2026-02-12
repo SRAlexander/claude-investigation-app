@@ -1,0 +1,287 @@
+{
+  "version": "1.0",
+  "categories": [
+    {
+      "id": "strategy_architecture",
+      "name": "Strategy and Architecture",
+      "skills": [
+        {
+          "code": "ARCH",
+          "name": "Solution architecture",
+          "levels": [
+            {
+              "level": 4,
+              "description": "Designs components of single information systems, ensuring technical alignment and integration."
+            },
+            {
+              "level": 5,
+              "description": "Designs information systems addressing business processes, ensuring alignment with enterprise architecture."
+            },
+            {
+              "level": 6,
+              "description": "Develops organisation-wide architecture strategies, provides authoritative advice and guidance."
+            }
+          ]
+        },
+        {
+          "code": "STPL",
+          "name": "Strategic planning",
+          "levels": [
+            {
+              "level": 5,
+              "description": "Contributes to the development of strategic plans within own specialism."
+            },
+            {
+              "level": 6,
+              "description": "Leads development of strategic plans for organisational activities or business functions."
+            },
+            {
+              "level": 7,
+              "description": "Directs strategic planning for the organisation, taking account of global trends and influences."
+            }
+          ]
+        },
+        {
+          "code": "ITSP",
+          "name": "IT strategy",
+          "levels": [
+            {
+              "level": 5,
+              "description": "Contributes to the definition and implementation of IT strategy aligned with business objectives."
+            },
+            {
+              "level": 6,
+              "description": "Develops IT strategy, ensuring alignment with business strategy and effective governance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development_implementation",
+      "name": "Development and Implementation",
+      "skills": [
+        {
+          "code": "PROG",
+          "name": "Programming/software development",
+          "levels": [
+            {
+              "level": 2,
+              "description": "Designs, codes, verifies, tests, documents simple programs and scripts under direction."
+            },
+            {
+              "level": 3,
+              "description": "Designs, codes, verifies, tests, documents, amends and refactors moderately complex programs."
+            },
+            {
+              "level": 4,
+              "description": "Designs, codes, verifies, tests, documents, amends and refactors complex programs and integration software components."
+            },
+            {
+              "level": 5,
+              "description": "Takes technical responsibility for all stages in the software development process."
+            }
+          ]
+        },
+        {
+          "code": "DESN",
+          "name": "Systems design",
+          "levels": [
+            {
+              "level": 3,
+              "description": "Designs systems components from supplied specifications in accordance with agreed standards."
+            },
+            {
+              "level": 4,
+              "description": "Designs moderately complex systems, ensuring that technical strategies are applied correctly."
+            },
+            {
+              "level": 5,
+              "description": "Designs complex systems from requirements, ensuring alignment with architecture principles."
+            }
+          ]
+        },
+        {
+          "code": "BINT",
+          "name": "Systems integration",
+          "levels": [
+            {
+              "level": 4,
+              "description": "Integrates component sub-systems in line with overall system design and architecture."
+            },
+            {
+              "level": 5,
+              "description": "Develops detailed design specifications for integration of systems and their components."
+            },
+            {
+              "level": 6,
+              "description": "Plans, designs and manages the integration of complex, large-scale systems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delivery_operation",
+      "name": "Delivery and Operation",
+      "skills": [
+        {
+          "code": "ITOP",
+          "name": "IT infrastructure",
+          "levels": [
+            {
+              "level": 3,
+              "description": "Carries out agreed operational procedures, including network configuration and other routine operations."
+            },
+            {
+              "level": 4,
+              "description": "Maintains IT infrastructure and configures/deploys IT infrastructure components."
+            },
+            {
+              "level": 5,
+              "description": "Designs, deploys and manages IT infrastructure ensuring effective capacity and performance."
+            }
+          ]
+        },
+        {
+          "code": "SYSP",
+          "name": "Systems software",
+          "levels": [
+            {
+              "level": 3,
+              "description": "Configures and installs systems software components and maintains documentation."
+            },
+            {
+              "level": 4,
+              "description": "Maintains and administers systems software, ensuring effective performance."
+            },
+            {
+              "level": 5,
+              "description": "Plans and drives system software configuration, maintenance and performance optimisation."
+            }
+          ]
+        },
+        {
+          "code": "DBAD",
+          "name": "Database administration",
+          "levels": [
+            {
+              "level": 3,
+              "description": "Uses database management system software and tools to collect agreed performance statistics."
+            },
+            {
+              "level": 4,
+              "description": "Provides database support and administration, resolving operational issues."
+            },
+            {
+              "level": 5,
+              "description": "Manages database environments and ensures database security, integrity and availability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills_quality",
+      "name": "Skills and Quality",
+      "skills": [
+        {
+          "code": "TSTD",
+          "name": "Test design",
+          "levels": [
+            {
+              "level": 3,
+              "description": "Reviews requirements and specifications, and defines test conditions."
+            },
+            {
+              "level": 4,
+              "description": "Designs test cases and scripts under own direction, mapping back to pre-determined criteria."
+            },
+            {
+              "level": 5,
+              "description": "Defines test strategies, directs test activities and takes responsibility for test process improvement."
+            }
+          ]
+        },
+        {
+          "code": "TEST",
+          "name": "Testing",
+          "levels": [
+            {
+              "level": 2,
+              "description": "Defines test cases and conducts tests according to plans and scripts."
+            },
+            {
+              "level": 3,
+              "description": "Creates and executes test cases and records outcomes and defects."
+            },
+            {
+              "level": 4,
+              "description": "Manages testing activities, ensuring test completion and issue resolution."
+            }
+          ]
+        },
+        {
+          "code": "QUAS",
+          "name": "Quality assurance",
+          "levels": [
+            {
+              "level": 4,
+              "description": "Ensures quality assurance processes are applied consistently and reviews quality records."
+            },
+            {
+              "level": 5,
+              "description": "Develops and implements quality management systems and drives quality improvement initiatives."
+            },
+            {
+              "level": 6,
+              "description": "Sets organisational quality strategy and leads quality management framework implementation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relationships_engagement",
+      "name": "Relationships and Engagement",
+      "skills": [
+        {
+          "code": "RLMT",
+          "name": "Stakeholder relationship management",
+          "levels": [
+            {
+              "level": 4,
+              "description": "Develops effective working relationships with stakeholders, understanding their needs and concerns."
+            },
+            {
+              "level": 5,
+              "description": "Manages stakeholder relationships, ensuring effective communication and expectation management."
+            },
+            {
+              "level": 6,
+              "description": "Develops strategic stakeholder relationships at senior level, influencing strategic direction."
+            }
+          ]
+        },
+        {
+          "code": "BURM",
+          "name": "Business analysis",
+          "levels": [
+            {
+              "level": 3,
+              "description": "Investigates operational needs and problems, contributing to recommendations for improvement."
+            },
+            {
+              "level": 4,
+              "description": "Investigates business requirements and defines business requirements and acceptance criteria."
+            },
+            {
+              "level": 5,
+              "description": "Leads analysis activities, defining business models and facilitating consensus."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

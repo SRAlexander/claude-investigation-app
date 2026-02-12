@@ -1,0 +1,31 @@
+.skill-levels {
+  padding-left: 1.5rem;
+  border-left: 4px solid govuk-colour('light-grey');
+}
+
+.govuk-checkboxes__hint {
+  margin-top: 0.5rem;
+  color: govuk-colour('dark-grey');
+}
+
+.skill-details {
+  margin-left: 2rem;
+
+  .govuk-inset-text {
+    border-left-color: govuk-colour('green');
+  }
+}
+
+.skill-edit-form {
+  margin-left: 2rem;
+
+  .govuk-inset-text {
+    border-left-color: govuk-colour('blue');
+  }
+}
+
+.govuk-button-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}

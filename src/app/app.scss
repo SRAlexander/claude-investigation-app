@@ -1,0 +1,75 @@
+// Responsive layout improvements
+.govuk-main-wrapper {
+  padding-bottom: 2rem;
+
+  @media (max-width: 40.0625em) {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+// Ensure touch targets are minimum 44x44px on mobile
+@media (max-width: 40.0625em) {
+  .govuk-button,
+  .govuk-checkboxes__input + .govuk-checkboxes__label,
+  .govuk-radios__input + .govuk-radios__label {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .govuk-checkboxes__input,
+  .govuk-radios__input {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+// Improve readability on small screens
+@media (max-width: 40.0625em) {
+  .govuk-heading-l {
+    font-size: 1.5rem;
+  }
+
+  .govuk-heading-m {
+    font-size: 1.25rem;
+  }
+
+  .skill-levels {
+    padding-left: 1rem;
+  }
+}
+
+// Stack button groups vertically on mobile
+@media (max-width: 40.0625em) {
+  .govuk-button-group {
+    flex-direction: column;
+    gap: 0.5rem;
+
+    .govuk-button {
+      width: 100%;
+    }
+  }
+}
+
+// Make filters collapsible on mobile
+@media (max-width: 40.0625em) {
+  .filters-container {
+    padding: 1rem;
+  }
+}
+
+// Improve modal responsiveness
+@media (max-width: 40.0625em) {
+  .import-dialog {
+    width: 95%;
+    padding: 1rem !important;
+  }
+
+  .govuk-notification-banner,
+  .govuk-error-summary {
+    max-width: 90%;
+    right: 5%;
+    left: 5%;
+  }
+}

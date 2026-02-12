@@ -1,0 +1,52 @@
+.govuk-footer {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid govuk-colour('mid-grey');
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.import-dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.import-dialog {
+  background: govuk-colour('white');
+  max-width: 600px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  .govuk-button-group {
+    margin-top: 2rem;
+  }
+}
+
+.govuk-notification-banner,
+.govuk-error-summary {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  max-width: 500px;
+  z-index: 2000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
