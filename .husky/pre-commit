@@ -1,0 +1,10 @@
+echo "🧪 Running tests before commit..."
+npm test
+
+if [ $? -ne 0 ]; then
+  echo "❌ Tests failed. Commit aborted."
+  echo "💡 Fix the failing tests before committing."
+  exit 1
+fi
+
+echo "✅ All tests passed!"
