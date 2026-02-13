@@ -6,7 +6,7 @@ export interface SkillProgress {
   level: number;
   acquired: boolean;
   dateAcquired: string | null;
-  evidence: string;
+  evidence: string[]; // Array of evidence items to support multiple entries
 }
 
 /**

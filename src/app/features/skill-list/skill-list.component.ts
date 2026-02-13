@@ -8,7 +8,8 @@ interface EditingState {
   skillCode: string;
   level: number;
   dateAcquired: string;
-  evidence: string;
+  evidence: string[]; // Array of evidence items
+  newEvidenceItem: string; // Temporary field for adding new evidence
   isNew: boolean;
 }
 
@@ -97,7 +98,8 @@ export class SkillListComponent implements OnInit {
         skillCode,
         level,
         dateAcquired: today,
-        evidence: '',
+        evidence: [],
+        newEvidenceItem: '',
         isNew: true
       });
       // Don't toggle yet - wait for save
@@ -119,7 +121,8 @@ export class SkillListComponent implements OnInit {
         skillCode,
         level,
         dateAcquired: progress.dateAcquired || new Date().toISOString().split('T')[0],
-        evidence: progress.evidence || '',
+        evidence: [...progress.evidence], // Create a copy of the array
+        newEvidenceItem: '',
         isNew: false
       });
     }
@@ -238,6 +241,42 @@ export class SkillListComponent implements OnInit {
     }
 
     return true;
+  }
+
+  /**
+   * Add a new evidence item to the editing state
+   */
+  addEvidenceItem(): void {
+    const editing = this.editingSkill();
+    if (!editing || !editing.newEvidenceItem.trim()) return;
+
+    const updated = {
+      ...editing,
+      evidence: [...editing.evidence, editing.newEvidenceItem.trim()],
+      newEvidenceItem: ''
+    };
+    this.editingSkill.set(updated);
+  }
+
+  /**
+   * Remove an evidence item from the editing state
+   */
+  removeEvidenceItem(index: number): void {
+    const editing = this.editingSkill();
+    if (!editing) return;
+
+    const updated = {
+      ...editing,
+      evidence: editing.evidence.filter((_, i) => i !== index)
+    };
+    this.editingSkill.set(updated);
+  }
+
+  /**
+   * Track by function for evidence items
+   */
+  trackByIndex(index: number): number {
+    return index;
   }
 
   /**

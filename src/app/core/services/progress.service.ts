@@ -41,7 +41,13 @@ export class ProgressService {
       const map = new Map<string, SkillProgress>();
       data.skills.forEach(skill => {
         const key = this.getProgressKey(skill.skillCode, skill.level);
-        map.set(key, skill);
+        // Migration: Convert old string evidence to array format
+        const migratedSkill: SkillProgress = {
+          ...skill,
+          evidence: Array.isArray(skill.evidence) ? skill.evidence :
+                   (skill.evidence ? [skill.evidence] : [])
+        };
+        map.set(key, migratedSkill);
       });
       this.progressMap.set(map);
     }
@@ -93,14 +99,14 @@ export class ProgressService {
   /**
    * Mark a skill as acquired
    */
-  markAsAcquired(skillCode: string, level: number, dateAcquired?: string, evidence?: string): void {
+  markAsAcquired(skillCode: string, level: number, dateAcquired?: string, evidence?: string[]): void {
     const key = this.getProgressKey(skillCode, level);
     const progress: SkillProgress = {
       skillCode,
       level,
       acquired: true,
       dateAcquired: dateAcquired || new Date().toISOString().split('T')[0],
-      evidence: evidence || ''
+      evidence: evidence || []
     };
 
     const newMap = new Map(this.progressMap());

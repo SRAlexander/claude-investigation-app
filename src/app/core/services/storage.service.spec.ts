@@ -53,7 +53,7 @@ describe('StorageService', () => {
           level: 3,
           acquired: true,
           dateAcquired: '2024-01-01',
-          evidence: 'Test evidence'
+          evidence: ['Test evidence']
         }
       ];
 
@@ -89,7 +89,7 @@ describe('StorageService', () => {
             level: 3,
             acquired: true,
             dateAcquired: '2024-01-01',
-            evidence: 'Test'
+            evidence: ['Test']
           }
         ]
       };

@@ -44,7 +44,7 @@ describe('ProgressService', () => {
             level: 3,
             acquired: true,
             dateAcquired: '2024-01-01',
-            evidence: 'Test'
+            evidence: ['Test']
           }
         ]
       };
@@ -73,14 +73,14 @@ describe('ProgressService', () => {
 
   describe('markAsAcquired', () => {
     it('should mark a skill as acquired', () => {
-      service.markAsAcquired('PROG', 3, '2024-01-01', 'Test evidence');
+      service.markAsAcquired('PROG', 3, '2024-01-01', ['Test evidence']);
 
       const progress = service.getProgress('PROG', 3);
 
       expect(progress).toBeDefined();
       expect(progress?.acquired).toBe(true);
       expect(progress?.dateAcquired).toBe('2024-01-01');
-      expect(progress?.evidence).toBe('Test evidence');
+      expect(progress?.evidence).toEqual(['Test evidence']);
     });
 
     it('should use current date if not provided', () => {
@@ -96,7 +96,7 @@ describe('ProgressService', () => {
 
       const progress = service.getProgress('PROG', 3);
 
-      expect(progress?.evidence).toBe('');
+      expect(progress?.evidence).toEqual([]);
     });
   });
 
@@ -113,7 +113,7 @@ describe('ProgressService', () => {
 
   describe('getProgress', () => {
     it('should return progress for a skill', () => {
-      service.markAsAcquired('PROG', 3, '2024-01-01', 'Test');
+      service.markAsAcquired('PROG', 3, '2024-01-01', ['Test']);
 
       const progress = service.getProgress('PROG', 3);
 
@@ -143,16 +143,16 @@ describe('ProgressService', () => {
 
   describe('updateProgress', () => {
     it('should update existing progress', () => {
-      service.markAsAcquired('PROG', 3, '2024-01-01', 'Original');
+      service.markAsAcquired('PROG', 3, '2024-01-01', ['Original']);
 
-      service.updateProgress('PROG', 3, { evidence: 'Updated' });
+      service.updateProgress('PROG', 3, { evidence: ['Updated'] });
 
       const progress = service.getProgress('PROG', 3);
-      expect(progress?.evidence).toBe('Updated');
+      expect(progress?.evidence).toEqual(['Updated']);
     });
 
     it('should not create new entry if skill does not exist', () => {
-      service.updateProgress('NONE', 1, { evidence: 'Test' });
+      service.updateProgress('NONE', 1, { evidence: ['Test'] });
 
       const progress = service.getProgress('NONE', 1);
       expect(progress).toBeUndefined();
@@ -206,7 +206,7 @@ describe('ProgressService', () => {
 
   describe('importProgress', () => {
     it('should import skills with merge', () => {
-      service.markAsAcquired('PROG', 3, '2024-01-01', 'Original');
+      service.markAsAcquired('PROG', 3, '2024-01-01', ['Original']);
 
       const imported: SkillProgress[] = [
         {
@@ -214,7 +214,7 @@ describe('ProgressService', () => {
           level: 4,
           acquired: true,
           dateAcquired: '2024-01-02',
-          evidence: 'Imported'
+          evidence: ['Imported']
         }
       ];
 
@@ -234,7 +234,7 @@ describe('ProgressService', () => {
           level: 4,
           acquired: true,
           dateAcquired: '2024-01-02',
-          evidence: 'New'
+          evidence: ['New']
         }
       ];
 

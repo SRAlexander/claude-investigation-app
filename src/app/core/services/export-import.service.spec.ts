@@ -65,7 +65,7 @@ describe('ExportImportService', () => {
             level: 3,
             acquired: true,
             dateAcquired: '2024-01-01',
-            evidence: 'Test'
+            evidence: ['Test']
           }
         ]
       };
@@ -107,7 +107,7 @@ describe('ExportImportService', () => {
             level: 3,
             acquired: true,
             dateAcquired: '2024-01-01',
-            evidence: 'Test'
+            evidence: ['Test']
           }
         ]
       };
@@ -175,7 +175,7 @@ describe('ExportImportService', () => {
             level: 10, // Invalid: must be 1-7
             acquired: true,
             dateAcquired: null,
-            evidence: ''
+            evidence: []
           }
         ]
       });
@@ -193,7 +193,7 @@ describe('ExportImportService', () => {
           level: 3,
           acquired: true,
           dateAcquired: '2024-01-01',
-          evidence: 'Original'
+          evidence: ['Original']
         }
       ];
 
@@ -203,7 +203,7 @@ describe('ExportImportService', () => {
           level: 4,
           acquired: true,
           dateAcquired: '2024-01-02',
-          evidence: 'New'
+          evidence: ['New']
         }
       ];
 
@@ -221,7 +221,7 @@ describe('ExportImportService', () => {
           level: 3,
           acquired: true,
           dateAcquired: '2024-01-01',
-          evidence: 'Original'
+          evidence: ['Original']
         }
       ];
 
@@ -231,14 +231,14 @@ describe('ExportImportService', () => {
           level: 3,
           acquired: true,
           dateAcquired: '2024-01-02',
-          evidence: 'Updated'
+          evidence: ['Updated']
         }
       ];
 
       const result = service.mergeSkills(existing, imported);
 
       expect(result.length).toBe(1);
-      expect(result[0].evidence).toBe('Updated');
+      expect(result[0].evidence).toEqual(['Updated']);
     });
   });
 
@@ -250,7 +250,7 @@ describe('ExportImportService', () => {
           level: 3,
           acquired: true,
           dateAcquired: '2024-01-01',
-          evidence: 'Original'
+          evidence: ['Original']
         }
       ];
 
@@ -260,14 +260,14 @@ describe('ExportImportService', () => {
           level: 3,
           acquired: true,
           dateAcquired: '2024-01-02',
-          evidence: 'Updated'
+          evidence: ['Updated']
         },
         {
           skillCode: 'TEST',
           level: 4,
           acquired: true,
           dateAcquired: '2024-01-02',
-          evidence: 'New'
+          evidence: ['New']
         }
       ];
 
@@ -285,7 +285,7 @@ describe('ExportImportService', () => {
           level: 4,
           acquired: true,
           dateAcquired: '2024-01-02',
-          evidence: 'New'
+          evidence: ['New']
         }
       ];
 

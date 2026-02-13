@@ -111,7 +111,8 @@ export class StorageService {
         typeof skill.level === 'number' &&
         typeof skill.acquired === 'boolean' &&
         (skill.dateAcquired === null || typeof skill.dateAcquired === 'string') &&
-        typeof skill.evidence === 'string'
+        // Support both old format (string) and new format (array) for migration
+        (typeof skill.evidence === 'string' || Array.isArray(skill.evidence))
       )
     );
   }

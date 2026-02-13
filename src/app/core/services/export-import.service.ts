@@ -134,8 +134,19 @@ export class ExportImportService {
       return { valid: false, error: `Skill at index ${index} has invalid dateAcquired field` };
     }
 
-    if (typeof skill.evidence !== 'string') {
-      return { valid: false, error: `Skill at index ${index} has invalid evidence field (must be string)` };
+    // Evidence can be either string (old format) or array (new format)
+    if (typeof skill.evidence === 'string') {
+      // Migration: Convert old string format to array
+      skill.evidence = skill.evidence ? [skill.evidence] : [];
+    } else if (!Array.isArray(skill.evidence)) {
+      return { valid: false, error: `Skill at index ${index} has invalid evidence field (must be array or string)` };
+    } else {
+      // Validate that all items in array are strings
+      for (let j = 0; j < skill.evidence.length; j++) {
+        if (typeof skill.evidence[j] !== 'string') {
+          return { valid: false, error: `Skill at index ${index} has non-string evidence item at index ${j}` };
+        }
+      }
     }
 
     return { valid: true };

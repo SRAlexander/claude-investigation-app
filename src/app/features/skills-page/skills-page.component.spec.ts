@@ -69,7 +69,7 @@ describe('SkillsPageComponent', () => {
           level: 3,
           acquired: true,
           dateAcquired: '2024-01-01',
-          evidence: 'Test'
+          evidence: ['Test']
         }
       ];
       mockProgressService.getAllProgress.mockReturnValue(mockProgress);
