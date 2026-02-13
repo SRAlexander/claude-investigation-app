@@ -1,7 +1,7 @@
 import { Component, OnInit, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
-import { ExportImportService, ProgressService, RoleService } from '../../core/services';
+import { ExportImportService, ProgressService, RoleService, FilterService } from '../../core/services';
 import { ProgressData } from '../../core/models';
 
 interface ImportStats {
@@ -25,7 +25,8 @@ export class ImportConfirmComponent implements OnInit {
     private router: Router,
     private exportImportService: ExportImportService,
     private progressService: ProgressService,
-    private roleService: RoleService
+    private roleService: RoleService,
+    private filterService: FilterService
   ) {
     // Get import data from router state
     const navigation = this.router.getCurrentNavigation();
@@ -80,6 +81,12 @@ export class ImportConfirmComponent implements OnInit {
     if (roleId) {
       const role = this.roleService.getRoleById(roleId);
       this.roleService.setSelectedRole(role || null);
+
+      // Set role filter and level filter to match the role
+      if (role) {
+        this.filterService.setRoleFilter(role.id);
+        this.filterService.setLevelFilters([role.level]);
+      }
     }
   }
 }

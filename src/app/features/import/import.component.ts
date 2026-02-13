@@ -1,7 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
-import { ExportImportService, ProgressService, RoleService } from '../../core/services';
+import { ExportImportService, ProgressService, RoleService, FilterService } from '../../core/services';
 
 interface NotificationMessage {
   type: 'success' | 'error';
@@ -23,7 +23,8 @@ export class ImportComponent {
     private router: Router,
     private exportImportService: ExportImportService,
     private progressService: ProgressService,
-    private roleService: RoleService
+    private roleService: RoleService,
+    private filterService: FilterService
   ) {}
 
   back(): void {
@@ -78,6 +79,12 @@ export class ImportComponent {
     if (roleId) {
       const role = this.roleService.getRoleById(roleId);
       this.roleService.setSelectedRole(role || null);
+
+      // Set role filter and level filter to match the role
+      if (role) {
+        this.filterService.setRoleFilter(role.id);
+        this.filterService.setLevelFilters([role.level]);
+      }
     }
   }
 }
