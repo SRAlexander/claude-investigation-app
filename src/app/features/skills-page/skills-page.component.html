@@ -1,30 +1,26 @@
 <div class="govuk-width-container">
-  <!-- Made Tech branded role banner -->
+  <!-- Role banner -->
   <div class="role-banner">
-    <div class="made-tech-banner">
-      <div class="banner-content">
-        <div class="banner-header">
-          <img src="assets/images/made-tech-logo.svg" alt="Made Tech" class="made-tech-logo" />
-          <div class="banner-title">
-            <h2 class="banner-heading">Target Role</h2>
-          </div>
-        </div>
-
+    <div class="govuk-notification-banner" role="region" aria-labelledby="role-banner-title">
+      <div class="govuk-notification-banner__header">
+        <h2 class="govuk-notification-banner__title" id="role-banner-title">
+          Target Role
+        </h2>
+      </div>
+      <div class="govuk-notification-banner__content">
         <!-- Role selected -->
         <ng-container *ngIf="roleService.getSelectedRole() as selectedRole; else noRole">
-          <div class="role-info">
-            <p class="role-name">
-              {{ selectedRole.title }} <span class="role-level">(Level {{ selectedRole.level }})</span>
-            </p>
-          </div>
-          <div class="banner-actions">
-            <button type="button" class="govuk-button made-tech-button" (click)="exportProgress()">
+          <p class="govuk-notification-banner__heading">
+            {{ selectedRole.title }} (Level {{ selectedRole.level }})
+          </p>
+          <div class="govuk-button-group govuk-!-margin-top-2">
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="exportProgress()">
               Export progress
             </button>
-            <button type="button" class="govuk-button made-tech-button-secondary" (click)="viewAnalytics()">
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="viewAnalytics()">
               View analytics
             </button>
-            <button type="button" class="govuk-button made-tech-button-secondary" (click)="changeRole()">
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="changeRole()">
               Change role
             </button>
           </div>
@@ -32,18 +28,18 @@
 
         <!-- No role selected -->
         <ng-template #noRole>
-          <div class="role-info">
-            <p class="role-name no-role">No role selected</p>
-            <p class="role-description">Select a target role to filter skills and track your progress.</p>
-          </div>
-          <div class="banner-actions">
-            <button type="button" class="govuk-button made-tech-button" (click)="exportProgress()">
+          <p class="govuk-notification-banner__heading">
+            No role selected
+          </p>
+          <p class="govuk-body">Select a target role to filter skills and track your progress.</p>
+          <div class="govuk-button-group govuk-!-margin-top-2">
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="exportProgress()">
               Export progress
             </button>
-            <button type="button" class="govuk-button made-tech-button-secondary" (click)="viewAnalytics()">
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="viewAnalytics()">
               View analytics
             </button>
-            <button type="button" class="govuk-button made-tech-button-secondary" (click)="changeRole()">
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="changeRole()">
               Select a role
             </button>
           </div>
