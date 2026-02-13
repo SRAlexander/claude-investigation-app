@@ -16,4 +16,5 @@ export interface ProgressData {
   version: string;
   lastUpdated: string;
   skills: SkillProgress[];
+  selectedRoleId?: string | null;
 }

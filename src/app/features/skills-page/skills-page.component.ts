@@ -40,10 +40,12 @@ export class SkillsPageComponent {
    * Export progress data as JSON file
    */
   exportProgress(): void {
+    const selectedRole = this.roleService.getSelectedRole();
     const progressData: ProgressData = {
       version: '1.0',
       lastUpdated: new Date().toISOString(),
-      skills: this.progressService.getAllProgress()
+      skills: this.progressService.getAllProgress(),
+      selectedRoleId: selectedRole?.id || null
     };
 
     this.exportImportService.exportToFile(progressData);

@@ -97,5 +97,31 @@ describe('SkillsPageComponent', () => {
       const exportCall = mockExportImportService.exportToFile.mock.calls[0][0];
       expect(exportCall.skills).toEqual([]);
     });
+
+    it('should include selected role ID in exported data', () => {
+      const mockRole = {
+        id: 'role1',
+        title: 'Software Developer',
+        level: 3,
+        coreSkills: [],
+        specialismSkills: [],
+        allSkills: []
+      };
+      mockRoleService.getSelectedRole.mockReturnValue(mockRole);
+
+      component.exportProgress();
+
+      const exportCall = mockExportImportService.exportToFile.mock.calls[0][0];
+      expect(exportCall.selectedRoleId).toBe('role1');
+    });
+
+    it('should export null for selectedRoleId when no role selected', () => {
+      mockRoleService.getSelectedRole.mockReturnValue(null);
+
+      component.exportProgress();
+
+      const exportCall = mockExportImportService.exportToFile.mock.calls[0][0];
+      expect(exportCall.selectedRoleId).toBeNull();
+    });
   });
 });

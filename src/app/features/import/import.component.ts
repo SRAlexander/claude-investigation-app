@@ -1,7 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
-import { ExportImportService, ProgressService } from '../../core/services';
+import { ExportImportService, ProgressService, RoleService } from '../../core/services';
 
 interface NotificationMessage {
   type: 'success' | 'error';
@@ -22,7 +22,8 @@ export class ImportComponent {
   constructor(
     private router: Router,
     private exportImportService: ExportImportService,
-    private progressService: ProgressService
+    private progressService: ProgressService,
+    private roleService: RoleService
   ) {}
 
   back(): void {
@@ -53,6 +54,7 @@ export class ImportComponent {
 
       if (existingSkills.length === 0) {
         this.progressService.importProgress(data.skills, false);
+        this.restoreSelectedRole(data.selectedRoleId);
         this.router.navigate(['/skills']);
       } else {
         this.router.navigate(['/import-confirm'], {
@@ -70,5 +72,12 @@ export class ImportComponent {
 
   dismissNotification(): void {
     this.notification.set(null);
+  }
+
+  private restoreSelectedRole(roleId?: string | null): void {
+    if (roleId) {
+      const role = this.roleService.getRoleById(roleId);
+      this.roleService.setSelectedRole(role || null);
+    }
   }
 }

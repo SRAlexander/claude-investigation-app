@@ -1,7 +1,7 @@
 import { Component, OnInit, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
-import { ExportImportService, ProgressService } from '../../core/services';
+import { ExportImportService, ProgressService, RoleService } from '../../core/services';
 import { ProgressData } from '../../core/models';
 
 interface ImportStats {
@@ -24,7 +24,8 @@ export class ImportConfirmComponent implements OnInit {
   constructor(
     private router: Router,
     private exportImportService: ExportImportService,
-    private progressService: ProgressService
+    private progressService: ProgressService,
+    private roleService: RoleService
   ) {
     // Get import data from router state
     const navigation = this.router.getCurrentNavigation();
@@ -59,6 +60,7 @@ export class ImportConfirmComponent implements OnInit {
 
     try {
       this.progressService.importProgress(data.skills, replaceExisting);
+      this.restoreSelectedRole(data.selectedRoleId);
 
       // Navigate to skills page to see imported data
       this.router.navigate(['/skills']);
@@ -72,5 +74,12 @@ export class ImportConfirmComponent implements OnInit {
    */
   cancel(): void {
     this.router.navigate(['/']);
+  }
+
+  private restoreSelectedRole(roleId?: string | null): void {
+    if (roleId) {
+      const role = this.roleService.getRoleById(roleId);
+      this.roleService.setSelectedRole(role || null);
+    }
   }
 }
