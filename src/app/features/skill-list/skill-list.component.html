@@ -16,15 +16,6 @@
 
   <!-- Skills list -->
   <div *ngIf="!isLoading() && !error()">
-    <!-- Progress summary -->
-    <div class="govuk-panel govuk-panel--confirmation govuk-!-margin-bottom-6" *ngIf="hasAcquiredSkills()">
-      <h2 class="govuk-panel__title">Skills Progress</h2>
-      <div class="govuk-panel__body">
-        <strong>{{ progressService.acquiredCount() }}</strong>
-        skill{{ progressService.acquiredCount() === 1 ? '' : 's' }} acquired
-      </div>
-    </div>
-
     <!-- Filter results info -->
     <div class="govuk-body govuk-!-margin-bottom-4" *ngIf="filterService.hasActiveFilters()">
       <strong>{{ visibleSkillsCount() }}</strong> skill{{ visibleSkillsCount() === 1 ? '' : 's' }} match your filters
@@ -36,10 +27,14 @@
 
       <!-- Skills in category -->
       <div *ngFor="let skill of category.skills; trackBy: trackBySkill" class="govuk-!-margin-bottom-6">
-        <h3 class="govuk-heading-m">
-          {{ skill.name }}
-          <span class="govuk-caption-m">{{ skill.code }}</span>
-        </h3>
+        <div class="skill-header">
+          <h3 class="govuk-heading-m">
+            {{ skill.name }}
+            <span class="govuk-caption-m">{{ skill.code }}</span>
+          </h3>
+          <span *ngIf="getSkillType(skill.code) === 'core'" class="skill-badge skill-badge--core">Required</span>
+          <span *ngIf="getSkillType(skill.code) === 'specialism'" class="skill-badge skill-badge--specialism">Specialism</span>
+        </div>
 
         <!-- Skill levels -->
         <div class="skill-levels">

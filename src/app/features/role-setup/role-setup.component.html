@@ -1,0 +1,47 @@
+<div class="govuk-width-container">
+  <main class="govuk-main-wrapper" id="main-content" role="main">
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+
+        <!-- Back link -->
+        <a href="#" class="govuk-back-link" (click)="back(); $event.preventDefault()">Back</a>
+
+        <h1 class="govuk-heading-xl">Select your role</h1>
+
+        <p class="govuk-body-l">
+          Choose the job role you're working towards. This helps us show you the most relevant SFIA skills.
+        </p>
+
+        <div class="govuk-form-group">
+          <label class="govuk-label govuk-label--m" for="role-select">
+            Target job role
+          </label>
+          <div class="govuk-hint">
+            Select a role to filter skills by your target level, or browse all skills without selecting a role.
+          </div>
+          <select
+            class="govuk-select govuk-!-width-full"
+            id="role-select"
+            [value]="selectedRoleId()"
+            (change)="onRoleChange($any($event.target).value)">
+            <option value="">Browse all skills (no specific role)</option>
+            <option *ngFor="let role of roles()" [value]="role.id">
+              {{ role.title }} (Level {{ role.level }})
+            </option>
+          </select>
+        </div>
+
+        <button
+          type="button"
+          class="govuk-button"
+          data-module="govuk-button"
+          (click)="continue()">
+          Continue
+        </button>
+
+      </div>
+    </div>
+
+  </main>
+</div>

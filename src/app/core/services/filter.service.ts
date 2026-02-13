@@ -9,7 +9,8 @@ export class FilterService {
   private filterState = signal<FilterState>({
     categories: [],
     levels: [],
-    status: StatusFilter.All
+    status: StatusFilter.All,
+    roleId: null
   });
 
   // Public readonly signals
@@ -20,7 +21,8 @@ export class FilterService {
     const filters = this.filterState();
     return filters.categories.length > 0 ||
            filters.levels.length > 0 ||
-           filters.status !== StatusFilter.All;
+           filters.status !== StatusFilter.All ||
+           filters.roleId !== null;
   });
 
   /**
@@ -72,13 +74,31 @@ export class FilterService {
   }
 
   /**
+   * Set role filter
+   */
+  setRoleFilter(roleId: string | null): void {
+    this.filterState.update(state => ({
+      ...state,
+      roleId
+    }));
+  }
+
+  /**
+   * Get current role filter
+   */
+  getRoleFilter(): string | null {
+    return this.filterState().roleId;
+  }
+
+  /**
    * Clear all filters
    */
   clearFilters(): void {
     this.filterState.set({
       categories: [],
       levels: [],
-      status: StatusFilter.All
+      status: StatusFilter.All,
+      roleId: null
     });
   }
 

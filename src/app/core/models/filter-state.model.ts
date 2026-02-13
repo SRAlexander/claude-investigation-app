@@ -14,4 +14,5 @@ export interface FilterState {
   categories: string[];
   levels: number[];
   status: StatusFilter;
+  roleId: string | null;
 }

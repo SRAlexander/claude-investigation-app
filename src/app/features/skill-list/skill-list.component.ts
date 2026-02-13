@@ -1,7 +1,7 @@
 import { Component, OnInit, signal, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { SkillDefinitionService, ProgressService, FilterService } from '../../core/services';
+import { SkillDefinitionService, ProgressService, FilterService, RoleService } from '../../core/services';
 import { Category, SkillDefinition, SkillLevel, SkillProgress, StatusFilter } from '../../core/models';
 
 interface EditingState {
@@ -61,7 +61,8 @@ export class SkillListComponent implements OnInit {
   constructor(
     private skillDefinitionService: SkillDefinitionService,
     public progressService: ProgressService,
-    public filterService: FilterService
+    public filterService: FilterService,
+    private roleService: RoleService
   ) {}
 
   ngOnInit(): void {
@@ -187,11 +188,41 @@ export class SkillListComponent implements OnInit {
   }
 
   /**
+   * Get skill type (core or specialism) for the selected role
+   */
+  getSkillType(skillCode: string): 'core' | 'specialism' | null {
+    const role = this.roleService.getSelectedRole();
+    if (!role) return null;
+
+    if (role.coreSkills.includes(skillCode)) {
+      return 'core';
+    } else if (role.specialismSkills.includes(skillCode)) {
+      return 'specialism';
+    }
+    return null;
+  }
+
+  /**
    * Determine if a skill level should be shown based on filters
    */
   private shouldShowSkillLevel(skillCode: string, level: number): boolean {
     const filters = this.filterService.currentFilters();
     const isAcquired = this.progressService.isAcquired(skillCode, level);
+
+    // Apply role filter - check if skill is in selected role's allSkills AND matches role level
+    if (filters.roleId) {
+      const selectedRole = this.roleService.getSelectedRole();
+      if (selectedRole) {
+        // Check if skill is in the role's skill list
+        if (!selectedRole.allSkills.includes(skillCode)) {
+          return false;
+        }
+        // Check if the skill level matches the role's level
+        if (level !== selectedRole.level) {
+          return false;
+        }
+      }
+    }
 
     // Apply level filter
     if (filters.levels.length > 0 && !filters.levels.includes(level)) {

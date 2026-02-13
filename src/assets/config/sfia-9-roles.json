@@ -1,0 +1,3635 @@
+{
+  "version": "1.0",
+  "roles": [
+    {
+      "id": "soft_eng_academy_pdp",
+      "title": "Academy Software Engineer",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "PROG",
+        "EMRG",
+        "DESN",
+        "TEST",
+        "SWDN",
+        "SLEN",
+        "SINT",
+        "CFMG"
+      ],
+      "specialismSkills": [
+        "PEMT",
+        "RELM",
+        "ARCH",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CFMG",
+        "CORE",
+        "DESN",
+        "EMRG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "soft_eng_associate_pdp",
+      "title": "Associate Software Engineer",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "PROG",
+        "EMRG",
+        "DESN",
+        "TEST",
+        "SWDN",
+        "SLEN",
+        "SINT",
+        "CFMG"
+      ],
+      "specialismSkills": [
+        "PEMT",
+        "RELM",
+        "ARCH",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CFMG",
+        "CORE",
+        "DESN",
+        "EMRG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "soft_eng_mid_pdp",
+      "title": "Mid Software Engineer",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "PROG",
+        "EMRG",
+        "DESN",
+        "TEST",
+        "SWDN",
+        "SLEN",
+        "SINT",
+        "CFMG"
+      ],
+      "specialismSkills": [
+        "PEMT",
+        "RELM",
+        "ARCH",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CFMG",
+        "CORE",
+        "DESN",
+        "EMRG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "soft_eng_senior_pdp",
+      "title": "Senior Software Engineer",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "PROG",
+        "EMRG",
+        "DESN",
+        "TEST",
+        "SWDN",
+        "SLEN",
+        "SINT",
+        "CFMG"
+      ],
+      "specialismSkills": [
+        "PEMT",
+        "RELM",
+        "ARCH",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CFMG",
+        "CORE",
+        "DESN",
+        "EMRG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "soft_eng_lead_pdp",
+      "title": "Lead Software Engineer",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "PROG",
+        "EMRG",
+        "DESN",
+        "TEST",
+        "SWDN",
+        "SLEN",
+        "SINT",
+        "CFMG"
+      ],
+      "specialismSkills": [
+        "PEMT",
+        "RELM",
+        "ARCH",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CFMG",
+        "CORE",
+        "DESN",
+        "EMRG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "soft_eng_principal_pdp",
+      "title": "Principal Software Engineer",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "PROG",
+        "EMRG",
+        "DESN",
+        "TEST",
+        "SWDN",
+        "SLEN",
+        "SINT",
+        "CFMG"
+      ],
+      "specialismSkills": [
+        "PEMT",
+        "RELM",
+        "ARCH",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CFMG",
+        "CORE",
+        "DESN",
+        "EMRG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "data_eng_academy_pdp",
+      "title": "Academy Data Engineer",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "DENG",
+        "DATM",
+        "PROG",
+        "DTAN",
+        "DBDS",
+        "SWDN",
+        "TEST"
+      ],
+      "specialismSkills": [
+        "ARCH",
+        "PEMT",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DENG",
+        "DTAN",
+        "PEMT",
+        "PROG",
+        "REQM",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "data_eng_associate_pdp",
+      "title": "Associate Data Engineer",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "DENG",
+        "DATM",
+        "PROG",
+        "DTAN",
+        "DBDS",
+        "SWDN",
+        "TEST"
+      ],
+      "specialismSkills": [
+        "ARCH",
+        "PEMT",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DENG",
+        "DTAN",
+        "PEMT",
+        "PROG",
+        "REQM",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "data_eng_mid_pdp",
+      "title": "Mid Data Engineer",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "DENG",
+        "DATM",
+        "PROG",
+        "DTAN",
+        "DBDS",
+        "SWDN",
+        "TEST"
+      ],
+      "specialismSkills": [
+        "ARCH",
+        "PEMT",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DENG",
+        "DTAN",
+        "PEMT",
+        "PROG",
+        "REQM",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "data_eng_senior_pdp",
+      "title": "Senior Data Engineer",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "DENG",
+        "DATM",
+        "PROG",
+        "DTAN",
+        "DBDS",
+        "SWDN",
+        "TEST"
+      ],
+      "specialismSkills": [
+        "ARCH",
+        "PEMT",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DENG",
+        "DTAN",
+        "PEMT",
+        "PROG",
+        "REQM",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "data_eng_lead_pdp",
+      "title": "Lead Data Engineer",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "DENG",
+        "DATM",
+        "PROG",
+        "DTAN",
+        "DBDS",
+        "SWDN",
+        "TEST"
+      ],
+      "specialismSkills": [
+        "ARCH",
+        "PEMT",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DENG",
+        "DTAN",
+        "PEMT",
+        "PROG",
+        "REQM",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "data_eng_principal_pdp",
+      "title": "Principal Data Engineer",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "DENG",
+        "DATM",
+        "PROG",
+        "DTAN",
+        "DBDS",
+        "SWDN",
+        "TEST"
+      ],
+      "specialismSkills": [
+        "ARCH",
+        "PEMT",
+        "REQM"
+      ],
+      "allSkills": [
+        "ARCH",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DENG",
+        "DTAN",
+        "PEMT",
+        "PROG",
+        "REQM",
+        "SWDN",
+        "TEST"
+      ]
+    },
+    {
+      "id": "dev_ops_eng_academy_pdp",
+      "title": "Academy DevOps Engineer",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "SLEN",
+        "PROG",
+        "REQM",
+        "CFMG",
+        "SINT",
+        "RELM",
+        "TEST",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "USUP",
+        "CHMG"
+      ],
+      "specialismSkills": [
+        "SWDN",
+        "VUAS",
+        "USER",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CHMG",
+        "CORE",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST",
+        "USER",
+        "USUP",
+        "VUAS"
+      ]
+    },
+    {
+      "id": "dev_ops_eng_associate_pdp",
+      "title": "Associate DevOps Engineer",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "SLEN",
+        "PROG",
+        "REQM",
+        "CFMG",
+        "SINT",
+        "RELM",
+        "TEST",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "USUP",
+        "CHMG"
+      ],
+      "specialismSkills": [
+        "SWDN",
+        "VUAS",
+        "USER",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CHMG",
+        "CORE",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST",
+        "USER",
+        "USUP",
+        "VUAS"
+      ]
+    },
+    {
+      "id": "dev_ops_eng_mid_pdp",
+      "title": "Mid DevOps Engineer",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "SLEN",
+        "PROG",
+        "REQM",
+        "CFMG",
+        "SINT",
+        "RELM",
+        "TEST",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "USUP",
+        "CHMG"
+      ],
+      "specialismSkills": [
+        "SWDN",
+        "VUAS",
+        "USER",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CHMG",
+        "CORE",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST",
+        "USER",
+        "USUP",
+        "VUAS"
+      ]
+    },
+    {
+      "id": "dev_ops_eng_senior_pdp",
+      "title": "Senior DevOps Engineer",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "SLEN",
+        "PROG",
+        "REQM",
+        "CFMG",
+        "SINT",
+        "RELM",
+        "TEST",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "USUP",
+        "CHMG"
+      ],
+      "specialismSkills": [
+        "SWDN",
+        "VUAS",
+        "USER",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CHMG",
+        "CORE",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST",
+        "USER",
+        "USUP",
+        "VUAS"
+      ]
+    },
+    {
+      "id": "dev_ops_eng_lead_pdp",
+      "title": "Lead DevOps Engineer",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "SLEN",
+        "PROG",
+        "REQM",
+        "CFMG",
+        "SINT",
+        "RELM",
+        "TEST",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "USUP",
+        "CHMG"
+      ],
+      "specialismSkills": [
+        "SWDN",
+        "VUAS",
+        "USER",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CHMG",
+        "CORE",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST",
+        "USER",
+        "USUP",
+        "VUAS"
+      ]
+    },
+    {
+      "id": "dev_ops_eng_principal_pdp",
+      "title": "Principal DevOps Engineer",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "SLEN",
+        "PROG",
+        "REQM",
+        "CFMG",
+        "SINT",
+        "RELM",
+        "TEST",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "USUP",
+        "CHMG"
+      ],
+      "specialismSkills": [
+        "SWDN",
+        "VUAS",
+        "USER",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CHMG",
+        "CORE",
+        "DBAD",
+        "ITOP",
+        "PBMG",
+        "PEMT",
+        "PROG",
+        "RELM",
+        "REQM",
+        "SINT",
+        "SLEN",
+        "SWDN",
+        "TEST",
+        "USER",
+        "USUP",
+        "VUAS"
+      ]
+    },
+    {
+      "id": "buisness_analysis_academy_pdp",
+      "title": "Academy Buisness Analysis",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "FEAS",
+        "REQM",
+        "METL",
+        "BPRE",
+        "DTAN",
+        "BPTS"
+      ],
+      "specialismSkills": [
+        "UNAN",
+        "BSMO",
+        "STPL",
+        "CNSL",
+        "RLMT",
+        "PROD",
+        "INOV",
+        "CIPM",
+        "BENM",
+        "OCDV",
+        "ITSP",
+        "DEMM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "BPRE",
+        "BPTS",
+        "BSMO",
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "DEMM",
+        "DTAN",
+        "FEAS",
+        "INOV",
+        "ITSP",
+        "METL",
+        "OCDV",
+        "PEMT",
+        "PROD",
+        "REQM",
+        "RLMT",
+        "STPL",
+        "UNAN"
+      ]
+    },
+    {
+      "id": "buisness_analysis_associate_pdp",
+      "title": "Associate Buisness Analysis",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "FEAS",
+        "REQM",
+        "METL",
+        "BPRE",
+        "DTAN",
+        "BPTS"
+      ],
+      "specialismSkills": [
+        "UNAN",
+        "BSMO",
+        "STPL",
+        "CNSL",
+        "RLMT",
+        "PROD",
+        "INOV",
+        "CIPM",
+        "BENM",
+        "OCDV",
+        "ITSP",
+        "DEMM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "BPRE",
+        "BPTS",
+        "BSMO",
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "DEMM",
+        "DTAN",
+        "FEAS",
+        "INOV",
+        "ITSP",
+        "METL",
+        "OCDV",
+        "PEMT",
+        "PROD",
+        "REQM",
+        "RLMT",
+        "STPL",
+        "UNAN"
+      ]
+    },
+    {
+      "id": "buisness_analysis_mid_pdp",
+      "title": "Mid Buisness Analysis",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "FEAS",
+        "REQM",
+        "METL",
+        "BPRE",
+        "DTAN",
+        "BPTS"
+      ],
+      "specialismSkills": [
+        "UNAN",
+        "BSMO",
+        "STPL",
+        "CNSL",
+        "RLMT",
+        "PROD",
+        "INOV",
+        "CIPM",
+        "BENM",
+        "OCDV",
+        "ITSP",
+        "DEMM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "BPRE",
+        "BPTS",
+        "BSMO",
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "DEMM",
+        "DTAN",
+        "FEAS",
+        "INOV",
+        "ITSP",
+        "METL",
+        "OCDV",
+        "PEMT",
+        "PROD",
+        "REQM",
+        "RLMT",
+        "STPL",
+        "UNAN"
+      ]
+    },
+    {
+      "id": "buisness_analysis_senior_pdp",
+      "title": "Senior Buisness Analysis",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "FEAS",
+        "REQM",
+        "METL",
+        "BPRE",
+        "DTAN",
+        "BPTS"
+      ],
+      "specialismSkills": [
+        "UNAN",
+        "BSMO",
+        "STPL",
+        "CNSL",
+        "RLMT",
+        "PROD",
+        "INOV",
+        "CIPM",
+        "BENM",
+        "OCDV",
+        "ITSP",
+        "DEMM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "BPRE",
+        "BPTS",
+        "BSMO",
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "DEMM",
+        "DTAN",
+        "FEAS",
+        "INOV",
+        "ITSP",
+        "METL",
+        "OCDV",
+        "PEMT",
+        "PROD",
+        "REQM",
+        "RLMT",
+        "STPL",
+        "UNAN"
+      ]
+    },
+    {
+      "id": "buisness_analysis_lead_pdp",
+      "title": "Lead Buisness Analysis",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "FEAS",
+        "REQM",
+        "METL",
+        "BPRE",
+        "DTAN",
+        "BPTS"
+      ],
+      "specialismSkills": [
+        "UNAN",
+        "BSMO",
+        "STPL",
+        "CNSL",
+        "RLMT",
+        "PROD",
+        "INOV",
+        "CIPM",
+        "BENM",
+        "OCDV",
+        "ITSP",
+        "DEMM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "BPRE",
+        "BPTS",
+        "BSMO",
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "DEMM",
+        "DTAN",
+        "FEAS",
+        "INOV",
+        "ITSP",
+        "METL",
+        "OCDV",
+        "PEMT",
+        "PROD",
+        "REQM",
+        "RLMT",
+        "STPL",
+        "UNAN"
+      ]
+    },
+    {
+      "id": "buisness_analysis_principal_pdp",
+      "title": "Principal Buisness Analysis",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "FEAS",
+        "REQM",
+        "METL",
+        "BPRE",
+        "DTAN",
+        "BPTS"
+      ],
+      "specialismSkills": [
+        "UNAN",
+        "BSMO",
+        "STPL",
+        "CNSL",
+        "RLMT",
+        "PROD",
+        "INOV",
+        "CIPM",
+        "BENM",
+        "OCDV",
+        "ITSP",
+        "DEMM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "BPRE",
+        "BPTS",
+        "BSMO",
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "DEMM",
+        "DTAN",
+        "FEAS",
+        "INOV",
+        "ITSP",
+        "METL",
+        "OCDV",
+        "PEMT",
+        "PROD",
+        "REQM",
+        "RLMT",
+        "STPL",
+        "UNAN"
+      ]
+    },
+    {
+      "id": "test_analysis_academy_pdp",
+      "title": "Academy Test Analysis",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "TEST",
+        "QUAS",
+        "BPTS",
+        "METL",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "PENT",
+        "BURM",
+        "TECH",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BPTS",
+        "BURM",
+        "CORE",
+        "METL",
+        "PEMT",
+        "PENT",
+        "QUAS",
+        "TECH",
+        "TEST",
+        "USEV"
+      ]
+    },
+    {
+      "id": "test_analysis_associate_pdp",
+      "title": "Associate Test Analysis",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "TEST",
+        "QUAS",
+        "BPTS",
+        "METL",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "PENT",
+        "BURM",
+        "TECH",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BPTS",
+        "BURM",
+        "CORE",
+        "METL",
+        "PEMT",
+        "PENT",
+        "QUAS",
+        "TECH",
+        "TEST",
+        "USEV"
+      ]
+    },
+    {
+      "id": "test_analysis_mid_pdp",
+      "title": "Mid Test Analysis",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "TEST",
+        "QUAS",
+        "BPTS",
+        "METL",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "PENT",
+        "BURM",
+        "TECH",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BPTS",
+        "BURM",
+        "CORE",
+        "METL",
+        "PEMT",
+        "PENT",
+        "QUAS",
+        "TECH",
+        "TEST",
+        "USEV"
+      ]
+    },
+    {
+      "id": "test_analysis_senior_pdp",
+      "title": "Senior Test Analysis",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "TEST",
+        "QUAS",
+        "BPTS",
+        "METL",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "PENT",
+        "BURM",
+        "TECH",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BPTS",
+        "BURM",
+        "CORE",
+        "METL",
+        "PEMT",
+        "PENT",
+        "QUAS",
+        "TECH",
+        "TEST",
+        "USEV"
+      ]
+    },
+    {
+      "id": "test_analysis_lead_pdp",
+      "title": "Lead Test Analysis",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "TEST",
+        "QUAS",
+        "BPTS",
+        "METL",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "PENT",
+        "BURM",
+        "TECH",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BPTS",
+        "BURM",
+        "CORE",
+        "METL",
+        "PEMT",
+        "PENT",
+        "QUAS",
+        "TECH",
+        "TEST",
+        "USEV"
+      ]
+    },
+    {
+      "id": "test_analysis_principal_pdp",
+      "title": "Principal Test Analysis",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "TEST",
+        "QUAS",
+        "BPTS",
+        "METL",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "PENT",
+        "BURM",
+        "TECH",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BPTS",
+        "BURM",
+        "CORE",
+        "METL",
+        "PEMT",
+        "PENT",
+        "QUAS",
+        "TECH",
+        "TEST",
+        "USEV"
+      ]
+    },
+    {
+      "id": "delivery_manager_academy_pdp",
+      "title": "Academy Delivery Manager",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "POMG",
+        "PGMG",
+        "PRMG",
+        "PROF",
+        "BENM",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "METL",
+        "DEMM",
+        "ISCO",
+        "MEAS",
+        "CIPM",
+        "INVA",
+        "FMIT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CIPM",
+        "CORE",
+        "DEMM",
+        "FMIT",
+        "INVA",
+        "ISCO",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "PGMG",
+        "POMG",
+        "PRMG",
+        "PROF",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "delivery_manager_associate_pdp",
+      "title": "Associate Delivery Manager",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "POMG",
+        "PGMG",
+        "PRMG",
+        "PROF",
+        "BENM",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "METL",
+        "DEMM",
+        "ISCO",
+        "MEAS",
+        "CIPM",
+        "INVA",
+        "FMIT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CIPM",
+        "CORE",
+        "DEMM",
+        "FMIT",
+        "INVA",
+        "ISCO",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "PGMG",
+        "POMG",
+        "PRMG",
+        "PROF",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "delivery_manager_mid_pdp",
+      "title": "Mid Delivery Manager",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "POMG",
+        "PGMG",
+        "PRMG",
+        "PROF",
+        "BENM",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "METL",
+        "DEMM",
+        "ISCO",
+        "MEAS",
+        "CIPM",
+        "INVA",
+        "FMIT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CIPM",
+        "CORE",
+        "DEMM",
+        "FMIT",
+        "INVA",
+        "ISCO",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "PGMG",
+        "POMG",
+        "PRMG",
+        "PROF",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "delivery_manager_senior_pdp",
+      "title": "Senior Delivery Manager",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "POMG",
+        "PGMG",
+        "PRMG",
+        "PROF",
+        "BENM",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "METL",
+        "DEMM",
+        "ISCO",
+        "MEAS",
+        "CIPM",
+        "INVA",
+        "FMIT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CIPM",
+        "CORE",
+        "DEMM",
+        "FMIT",
+        "INVA",
+        "ISCO",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "PGMG",
+        "POMG",
+        "PRMG",
+        "PROF",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "delivery_manager_lead_pdp",
+      "title": "Lead Delivery Manager",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "POMG",
+        "PGMG",
+        "PRMG",
+        "PROF",
+        "BENM",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "METL",
+        "DEMM",
+        "ISCO",
+        "MEAS",
+        "CIPM",
+        "INVA",
+        "FMIT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CIPM",
+        "CORE",
+        "DEMM",
+        "FMIT",
+        "INVA",
+        "ISCO",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "PGMG",
+        "POMG",
+        "PRMG",
+        "PROF",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "delivery_manager_principal_pdp",
+      "title": "Principal Delivery Manager",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "POMG",
+        "PGMG",
+        "PRMG",
+        "PROF",
+        "BENM",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "METL",
+        "DEMM",
+        "ISCO",
+        "MEAS",
+        "CIPM",
+        "INVA",
+        "FMIT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CIPM",
+        "CORE",
+        "DEMM",
+        "FMIT",
+        "INVA",
+        "ISCO",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "PGMG",
+        "POMG",
+        "PRMG",
+        "PROF",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "scrum_master_academy_pdp",
+      "title": "Academy Scrum Master",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "ORDI",
+        "OFCL",
+        "RLMT",
+        "INOV",
+        "OCDV",
+        "EEXP",
+        "MEAS",
+        "ETDL",
+        "CNSL"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CIPM",
+        "KNOW",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "EEXP",
+        "ETDL",
+        "INOV",
+        "KNOW",
+        "MEAS",
+        "METL",
+        "OCDV",
+        "OFCL",
+        "ORDI",
+        "PEMT",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "scrum_master_associate_pdp",
+      "title": "Associate Scrum Master",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "ORDI",
+        "OFCL",
+        "RLMT",
+        "INOV",
+        "OCDV",
+        "EEXP",
+        "MEAS",
+        "ETDL",
+        "CNSL"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CIPM",
+        "KNOW",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "EEXP",
+        "ETDL",
+        "INOV",
+        "KNOW",
+        "MEAS",
+        "METL",
+        "OCDV",
+        "OFCL",
+        "ORDI",
+        "PEMT",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "scrum_masterr_mid_pdp",
+      "title": "Mid Scrum Master",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "ORDI",
+        "OFCL",
+        "RLMT",
+        "INOV",
+        "OCDV",
+        "EEXP",
+        "MEAS",
+        "ETDL",
+        "CNSL"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CIPM",
+        "KNOW",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "EEXP",
+        "ETDL",
+        "INOV",
+        "KNOW",
+        "MEAS",
+        "METL",
+        "OCDV",
+        "OFCL",
+        "ORDI",
+        "PEMT",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "scrum_master_senior_pdp",
+      "title": "Senior Scrum Master",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "ORDI",
+        "OFCL",
+        "RLMT",
+        "INOV",
+        "OCDV",
+        "EEXP",
+        "MEAS",
+        "ETDL",
+        "CNSL"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CIPM",
+        "KNOW",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "EEXP",
+        "ETDL",
+        "INOV",
+        "KNOW",
+        "MEAS",
+        "METL",
+        "OCDV",
+        "OFCL",
+        "ORDI",
+        "PEMT",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "scrum_master_lead_pdp",
+      "title": "Lead Scrum Master",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "ORDI",
+        "OFCL",
+        "RLMT",
+        "INOV",
+        "OCDV",
+        "EEXP",
+        "MEAS",
+        "ETDL",
+        "CNSL"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CIPM",
+        "KNOW",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "EEXP",
+        "ETDL",
+        "INOV",
+        "KNOW",
+        "MEAS",
+        "METL",
+        "OCDV",
+        "OFCL",
+        "ORDI",
+        "PEMT",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "scrum_master_principal_pdp",
+      "title": "Principal Scrum Master",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "BUSA",
+        "ORDI",
+        "OFCL",
+        "RLMT",
+        "INOV",
+        "OCDV",
+        "EEXP",
+        "MEAS",
+        "ETDL",
+        "CNSL"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CIPM",
+        "KNOW",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BUSA",
+        "CIPM",
+        "CNSL",
+        "CORE",
+        "EEXP",
+        "ETDL",
+        "INOV",
+        "KNOW",
+        "MEAS",
+        "METL",
+        "OCDV",
+        "OFCL",
+        "ORDI",
+        "PEMT",
+        "RLMT"
+      ]
+    },
+    {
+      "id": "solutions_architect_academy_pdp",
+      "title": "Academy Solutions Architect",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "ARCH",
+        "REQM",
+        "DTAN",
+        "DBDS",
+        "DATM",
+        "DESN",
+        "TECH",
+        "METL",
+        "NTDS"
+      ],
+      "specialismSkills": [
+        "DEMM",
+        "SCTY",
+        "EMRG",
+        "CNSL",
+        "BPRE",
+        "BUSA",
+        "FEAS",
+        "BSMO",
+        "SWDN",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ARCH",
+        "BPRE",
+        "BSMO",
+        "BUSA",
+        "CNSL",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DEMM",
+        "DESN",
+        "DTAN",
+        "EMRG",
+        "FEAS",
+        "METL",
+        "NTDS",
+        "PEMT",
+        "REQM",
+        "SCTY",
+        "SWDN",
+        "TECH"
+      ]
+    },
+    {
+      "id": "solutions_architect_associate_pdp",
+      "title": "Associate Solutions Architect",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "ARCH",
+        "REQM",
+        "DTAN",
+        "DBDS",
+        "DATM",
+        "DESN",
+        "TECH",
+        "METL",
+        "NTDS"
+      ],
+      "specialismSkills": [
+        "DEMM",
+        "SCTY",
+        "EMRG",
+        "CNSL",
+        "BPRE",
+        "BUSA",
+        "FEAS",
+        "BSMO",
+        "SWDN",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ARCH",
+        "BPRE",
+        "BSMO",
+        "BUSA",
+        "CNSL",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DEMM",
+        "DESN",
+        "DTAN",
+        "EMRG",
+        "FEAS",
+        "METL",
+        "NTDS",
+        "PEMT",
+        "REQM",
+        "SCTY",
+        "SWDN",
+        "TECH"
+      ]
+    },
+    {
+      "id": "solutions_architect_mid_pdp",
+      "title": "Mid Solutions Architect",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "ARCH",
+        "REQM",
+        "DTAN",
+        "DBDS",
+        "DATM",
+        "DESN",
+        "TECH",
+        "METL",
+        "NTDS"
+      ],
+      "specialismSkills": [
+        "DEMM",
+        "SCTY",
+        "EMRG",
+        "CNSL",
+        "BPRE",
+        "BUSA",
+        "FEAS",
+        "BSMO",
+        "SWDN",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ARCH",
+        "BPRE",
+        "BSMO",
+        "BUSA",
+        "CNSL",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DEMM",
+        "DESN",
+        "DTAN",
+        "EMRG",
+        "FEAS",
+        "METL",
+        "NTDS",
+        "PEMT",
+        "REQM",
+        "SCTY",
+        "SWDN",
+        "TECH"
+      ]
+    },
+    {
+      "id": "solutions_architect_senior_pdp",
+      "title": "Senior Solution Architect",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "ARCH",
+        "REQM",
+        "DTAN",
+        "DBDS",
+        "DATM",
+        "DESN",
+        "TECH",
+        "METL",
+        "NTDS"
+      ],
+      "specialismSkills": [
+        "DEMM",
+        "SCTY",
+        "EMRG",
+        "CNSL",
+        "BPRE",
+        "BUSA",
+        "FEAS",
+        "BSMO",
+        "SWDN",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ARCH",
+        "BPRE",
+        "BSMO",
+        "BUSA",
+        "CNSL",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DEMM",
+        "DESN",
+        "DTAN",
+        "EMRG",
+        "FEAS",
+        "METL",
+        "NTDS",
+        "PEMT",
+        "REQM",
+        "SCTY",
+        "SWDN",
+        "TECH"
+      ]
+    },
+    {
+      "id": "solutions_architect_lead_pdp",
+      "title": "Lead Solution Architect",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "ARCH",
+        "REQM",
+        "DTAN",
+        "DBDS",
+        "DATM",
+        "DESN",
+        "TECH",
+        "METL",
+        "NTDS"
+      ],
+      "specialismSkills": [
+        "DEMM",
+        "SCTY",
+        "EMRG",
+        "CNSL",
+        "BPRE",
+        "BUSA",
+        "FEAS",
+        "BSMO",
+        "SWDN",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ARCH",
+        "BPRE",
+        "BSMO",
+        "BUSA",
+        "CNSL",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DEMM",
+        "DESN",
+        "DTAN",
+        "EMRG",
+        "FEAS",
+        "METL",
+        "NTDS",
+        "PEMT",
+        "REQM",
+        "SCTY",
+        "SWDN",
+        "TECH"
+      ]
+    },
+    {
+      "id": "solutions_architect_principal_pdp",
+      "title": "Principal Solution Architect",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "ARCH",
+        "REQM",
+        "DTAN",
+        "DBDS",
+        "DATM",
+        "DESN",
+        "TECH",
+        "METL",
+        "NTDS"
+      ],
+      "specialismSkills": [
+        "DEMM",
+        "SCTY",
+        "EMRG",
+        "CNSL",
+        "BPRE",
+        "BUSA",
+        "FEAS",
+        "BSMO",
+        "SWDN",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ARCH",
+        "BPRE",
+        "BSMO",
+        "BUSA",
+        "CNSL",
+        "CORE",
+        "DATM",
+        "DBDS",
+        "DEMM",
+        "DESN",
+        "DTAN",
+        "EMRG",
+        "FEAS",
+        "METL",
+        "NTDS",
+        "PEMT",
+        "REQM",
+        "SCTY",
+        "SWDN",
+        "TECH"
+      ]
+    },
+    {
+      "id": "user_researcher_academy_pdp",
+      "title": "Academy User Researcher",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "URCH",
+        "UNAN",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CNSL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CNSL",
+        "CORE",
+        "METL",
+        "PEMT",
+        "UNAN",
+        "URCH",
+        "USEV"
+      ]
+    },
+    {
+      "id": "user_researcher_associate_pdp",
+      "title": "Associate User Researcher",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "URCH",
+        "UNAN",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CNSL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CNSL",
+        "CORE",
+        "METL",
+        "PEMT",
+        "UNAN",
+        "URCH",
+        "USEV"
+      ]
+    },
+    {
+      "id": "user_researcher_mid_pdp",
+      "title": "Mid User Researcher",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "URCH",
+        "UNAN",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CNSL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CNSL",
+        "CORE",
+        "METL",
+        "PEMT",
+        "UNAN",
+        "URCH",
+        "USEV"
+      ]
+    },
+    {
+      "id": "user_researcher_senior_pdp",
+      "title": "Senior  User Researcher",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "URCH",
+        "UNAN",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CNSL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CNSL",
+        "CORE",
+        "METL",
+        "PEMT",
+        "UNAN",
+        "URCH",
+        "USEV"
+      ]
+    },
+    {
+      "id": "user_researcher_lead_pdp",
+      "title": "Lead User Researcher",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "URCH",
+        "UNAN",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CNSL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CNSL",
+        "CORE",
+        "METL",
+        "PEMT",
+        "UNAN",
+        "URCH",
+        "USEV"
+      ]
+    },
+    {
+      "id": "user_researcher_principal_pdp",
+      "title": "Principal User Researcher",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "URCH",
+        "UNAN",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "METL",
+        "CNSL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CNSL",
+        "CORE",
+        "METL",
+        "PEMT",
+        "UNAN",
+        "URCH",
+        "USEV"
+      ]
+    },
+    {
+      "id": "ux_designer_academy_pdp",
+      "title": "Academy UX Designer",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "UNAN",
+        "HCEV",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "REQM",
+        "METL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "HCEV",
+        "METL",
+        "PEMT",
+        "REQM",
+        "UNAN",
+        "USEV"
+      ]
+    },
+    {
+      "id": "ux_designer_associate_pdp",
+      "title": "Associate UX Designer",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "UNAN",
+        "HCEV",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "REQM",
+        "METL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "HCEV",
+        "METL",
+        "PEMT",
+        "REQM",
+        "UNAN",
+        "USEV"
+      ]
+    },
+    {
+      "id": "ux_designer_mid_pdp",
+      "title": "Mid UX Designer",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "UNAN",
+        "HCEV",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "REQM",
+        "METL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "HCEV",
+        "METL",
+        "PEMT",
+        "REQM",
+        "UNAN",
+        "USEV"
+      ]
+    },
+    {
+      "id": "ux_designer_senior_pdp",
+      "title": "Senior UX Designer",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "UNAN",
+        "HCEV",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "REQM",
+        "METL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "HCEV",
+        "METL",
+        "PEMT",
+        "REQM",
+        "UNAN",
+        "USEV"
+      ]
+    },
+    {
+      "id": "ux_designer_lead_pdp",
+      "title": "Lead UX Designer",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "UNAN",
+        "HCEV",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "REQM",
+        "METL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "HCEV",
+        "METL",
+        "PEMT",
+        "REQM",
+        "UNAN",
+        "USEV"
+      ]
+    },
+    {
+      "id": "ux_designer_principal_pdp",
+      "title": "Principal UX Designer",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "UNAN",
+        "HCEV",
+        "USEV"
+      ],
+      "specialismSkills": [
+        "REQM",
+        "METL",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "HCEV",
+        "METL",
+        "PEMT",
+        "REQM",
+        "UNAN",
+        "USEV"
+      ]
+    },
+    {
+      "id": "finance_manager_academy_pdp",
+      "title": "Academy Finance Manager",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "FMIT",
+        "INVA"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "FMIT",
+        "INVA",
+        "PEMT"
+      ]
+    },
+    {
+      "id": "finance_manager_associate_pdp",
+      "title": "Associate Finance Manager",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "FMIT",
+        "INVA"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "FMIT",
+        "INVA",
+        "PEMT"
+      ]
+    },
+    {
+      "id": "finance_manager_mid_pdp",
+      "title": "Mid Finance Manager",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "FMIT",
+        "INVA"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "FMIT",
+        "INVA",
+        "PEMT"
+      ]
+    },
+    {
+      "id": "finance_manager_senior_pdp",
+      "title": "Senior Finance Manager",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "FMIT",
+        "INVA"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "FMIT",
+        "INVA",
+        "PEMT"
+      ]
+    },
+    {
+      "id": "finance_manager_lead_pdp",
+      "title": "Lead Finance Manager",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "FMIT",
+        "INVA"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "FMIT",
+        "INVA",
+        "PEMT"
+      ]
+    },
+    {
+      "id": "finance_manager_principal_pdp",
+      "title": "Principal Finance Manager",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "FMIT",
+        "INVA"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "FMIT",
+        "INVA",
+        "PEMT"
+      ]
+    },
+    {
+      "id": "contract_manager_academy_pdp",
+      "title": "Academy Contract Manager",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "SORC",
+        "ITCM",
+        "SUPP"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "ITCM",
+        "PEMT",
+        "SORC",
+        "SUPP"
+      ]
+    },
+    {
+      "id": "contract_manager_associate_pdp",
+      "title": "Associate Contract Manager",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "SORC",
+        "ITCM",
+        "SUPP"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "ITCM",
+        "PEMT",
+        "SORC",
+        "SUPP"
+      ]
+    },
+    {
+      "id": "contract_manager_mid_pdp",
+      "title": "Mid Contract Manager",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "SORC",
+        "ITCM",
+        "SUPP"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "ITCM",
+        "PEMT",
+        "SORC",
+        "SUPP"
+      ]
+    },
+    {
+      "id": "contract_manager_senior_pdp",
+      "title": "Senior Contract Manager",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "SORC",
+        "ITCM",
+        "SUPP"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "ITCM",
+        "PEMT",
+        "SORC",
+        "SUPP"
+      ]
+    },
+    {
+      "id": "contract_manager_lead_pdp",
+      "title": "Lead Contract Manager",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "SORC",
+        "ITCM",
+        "SUPP"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "ITCM",
+        "PEMT",
+        "SORC",
+        "SUPP"
+      ]
+    },
+    {
+      "id": "contract_manager_principal_pdp",
+      "title": "Principal Contract Manager",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "SORC",
+        "ITCM",
+        "SUPP"
+      ],
+      "specialismSkills": [
+        "BENM",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BENM",
+        "CORE",
+        "ITCM",
+        "PEMT",
+        "SORC",
+        "SUPP"
+      ]
+    },
+    {
+      "id": "resource_manager_academy_pdp",
+      "title": "Academy Resource Manager",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "RESC",
+        "WFPL"
+      ],
+      "specialismSkills": [
+        "LEDA",
+        "ITCM",
+        "SUPP",
+        "RLMT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ITCM",
+        "LEDA",
+        "PEMT",
+        "RESC",
+        "RLMT",
+        "SUPP",
+        "WFPL"
+      ]
+    },
+    {
+      "id": "resource_manager_associate_pdp",
+      "title": "Associate Resource Manager",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "RESC",
+        "WFPL"
+      ],
+      "specialismSkills": [
+        "LEDA",
+        "ITCM",
+        "SUPP",
+        "RLMT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ITCM",
+        "LEDA",
+        "PEMT",
+        "RESC",
+        "RLMT",
+        "SUPP",
+        "WFPL"
+      ]
+    },
+    {
+      "id": "resource_manager_mid_pdp",
+      "title": "Mid Resource Manager",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "RESC",
+        "WFPL"
+      ],
+      "specialismSkills": [
+        "LEDA",
+        "ITCM",
+        "SUPP",
+        "RLMT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ITCM",
+        "LEDA",
+        "PEMT",
+        "RESC",
+        "RLMT",
+        "SUPP",
+        "WFPL"
+      ]
+    },
+    {
+      "id": "resource_manager_senior_pdp",
+      "title": "Senior Resource Manager",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "RESC",
+        "WFPL"
+      ],
+      "specialismSkills": [
+        "LEDA",
+        "ITCM",
+        "SUPP",
+        "RLMT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ITCM",
+        "LEDA",
+        "PEMT",
+        "RESC",
+        "RLMT",
+        "SUPP",
+        "WFPL"
+      ]
+    },
+    {
+      "id": "resource_manager_lead_pdp",
+      "title": "Lead Resource Manager",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "RESC",
+        "WFPL"
+      ],
+      "specialismSkills": [
+        "LEDA",
+        "ITCM",
+        "SUPP",
+        "RLMT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ITCM",
+        "LEDA",
+        "PEMT",
+        "RESC",
+        "RLMT",
+        "SUPP",
+        "WFPL"
+      ]
+    },
+    {
+      "id": "resource_manager_principal_pdp",
+      "title": "Principal Resource Manager",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "RESC",
+        "WFPL"
+      ],
+      "specialismSkills": [
+        "LEDA",
+        "ITCM",
+        "SUPP",
+        "RLMT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ITCM",
+        "LEDA",
+        "PEMT",
+        "RESC",
+        "RLMT",
+        "SUPP",
+        "WFPL"
+      ]
+    },
+    {
+      "id": "cloud_engineer_academy_pdp",
+      "title": "Academy Cloud Engineer",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "ITOP",
+        "SYSP",
+        "SINT",
+        "TEST",
+        "NTDS",
+        "NTAS",
+        "HSIN",
+        "STMG"
+      ],
+      "specialismSkills": [
+        "DESN",
+        "DCMA",
+        "CFMG",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CORE",
+        "DCMA",
+        "DESN",
+        "HSIN",
+        "ITOP",
+        "NTAS",
+        "NTDS",
+        "PEMT",
+        "SINT",
+        "STMG",
+        "SYSP",
+        "TEST"
+      ]
+    },
+    {
+      "id": "cloud_engineer_associate_pdp",
+      "title": "Associate Cloud Engineer",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "ITOP",
+        "SYSP",
+        "SINT",
+        "TEST",
+        "NTDS",
+        "NTAS",
+        "HSIN",
+        "STMG"
+      ],
+      "specialismSkills": [
+        "DESN",
+        "DCMA",
+        "CFMG",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CORE",
+        "DCMA",
+        "DESN",
+        "HSIN",
+        "ITOP",
+        "NTAS",
+        "NTDS",
+        "PEMT",
+        "SINT",
+        "STMG",
+        "SYSP",
+        "TEST"
+      ]
+    },
+    {
+      "id": "cloud_engineer_mid_pdp",
+      "title": "Mid Cloud Engineer",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "ITOP",
+        "SYSP",
+        "SINT",
+        "TEST",
+        "NTDS",
+        "NTAS",
+        "HSIN",
+        "STMG"
+      ],
+      "specialismSkills": [
+        "DESN",
+        "DCMA",
+        "CFMG",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CORE",
+        "DCMA",
+        "DESN",
+        "HSIN",
+        "ITOP",
+        "NTAS",
+        "NTDS",
+        "PEMT",
+        "SINT",
+        "STMG",
+        "SYSP",
+        "TEST"
+      ]
+    },
+    {
+      "id": "cloud_engineer_senior_pdp",
+      "title": "Senior Cloud Engineer",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "ITOP",
+        "SYSP",
+        "SINT",
+        "TEST",
+        "NTDS",
+        "NTAS",
+        "HSIN",
+        "STMG"
+      ],
+      "specialismSkills": [
+        "DESN",
+        "DCMA",
+        "CFMG",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CORE",
+        "DCMA",
+        "DESN",
+        "HSIN",
+        "ITOP",
+        "NTAS",
+        "NTDS",
+        "PEMT",
+        "SINT",
+        "STMG",
+        "SYSP",
+        "TEST"
+      ]
+    },
+    {
+      "id": "cloud_engineer_lead_pdp",
+      "title": "Lead Cloud Engineer",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "ITOP",
+        "SYSP",
+        "SINT",
+        "TEST",
+        "NTDS",
+        "NTAS",
+        "HSIN",
+        "STMG"
+      ],
+      "specialismSkills": [
+        "DESN",
+        "DCMA",
+        "CFMG",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CORE",
+        "DCMA",
+        "DESN",
+        "HSIN",
+        "ITOP",
+        "NTAS",
+        "NTDS",
+        "PEMT",
+        "SINT",
+        "STMG",
+        "SYSP",
+        "TEST"
+      ]
+    },
+    {
+      "id": "cloud_engineer_principal_pdp",
+      "title": "Principal Cloud Engineer",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "ITOP",
+        "SYSP",
+        "SINT",
+        "TEST",
+        "NTDS",
+        "NTAS",
+        "HSIN",
+        "STMG"
+      ],
+      "specialismSkills": [
+        "DESN",
+        "DCMA",
+        "CFMG",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CFMG",
+        "CORE",
+        "DCMA",
+        "DESN",
+        "HSIN",
+        "ITOP",
+        "NTAS",
+        "NTDS",
+        "PEMT",
+        "SINT",
+        "STMG",
+        "SYSP",
+        "TEST"
+      ]
+    },
+    {
+      "id": "learning_and_development_academy_pdp",
+      "title": "Academy L&D Manager",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "ETMG",
+        "ETDL",
+        "TMCR"
+      ],
+      "specialismSkills": [
+        "METL",
+        "MEAS",
+        "ICPM",
+        "INCA",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ETDL",
+        "ETMG",
+        "ICPM",
+        "INCA",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "TMCR"
+      ]
+    },
+    {
+      "id": "learning_and_development_associate_pdp",
+      "title": "Associate L&D Manager",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "ETMG",
+        "ETDL",
+        "TMCR"
+      ],
+      "specialismSkills": [
+        "METL",
+        "MEAS",
+        "ICPM",
+        "INCA",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ETDL",
+        "ETMG",
+        "ICPM",
+        "INCA",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "TMCR"
+      ]
+    },
+    {
+      "id": "learning_and_development_mid_pdp",
+      "title": "Mid L&D Manager",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "ETMG",
+        "ETDL",
+        "TMCR"
+      ],
+      "specialismSkills": [
+        "METL",
+        "MEAS",
+        "ICPM",
+        "INCA",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ETDL",
+        "ETMG",
+        "ICPM",
+        "INCA",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "TMCR"
+      ]
+    },
+    {
+      "id": "learning_and_development_senior_pdp",
+      "title": "Senior L&D Manager",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "ETMG",
+        "ETDL",
+        "TMCR"
+      ],
+      "specialismSkills": [
+        "METL",
+        "MEAS",
+        "ICPM",
+        "INCA",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ETDL",
+        "ETMG",
+        "ICPM",
+        "INCA",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "TMCR"
+      ]
+    },
+    {
+      "id": "learning_and_development_lead_pdp",
+      "title": "Lead L&D Manager",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "ETMG",
+        "ETDL",
+        "TMCR"
+      ],
+      "specialismSkills": [
+        "METL",
+        "MEAS",
+        "ICPM",
+        "INCA",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ETDL",
+        "ETMG",
+        "ICPM",
+        "INCA",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "TMCR"
+      ]
+    },
+    {
+      "id": "learning_and_development_principal_pdp",
+      "title": "Principal L&D Manager",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "ETMG",
+        "ETDL",
+        "TMCR"
+      ],
+      "specialismSkills": [
+        "METL",
+        "MEAS",
+        "ICPM",
+        "INCA",
+        "PEMT"
+      ],
+      "allSkills": [
+        "CORE",
+        "ETDL",
+        "ETMG",
+        "ICPM",
+        "INCA",
+        "MEAS",
+        "METL",
+        "PEMT",
+        "TMCR"
+      ]
+    },
+    {
+      "id": "information_security_manager_academy_pdp",
+      "title": "Academy Information Security Manager",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "SCTY",
+        "GON",
+        "BURM",
+        "IRMG",
+        "INAS",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "OCDV",
+        "STPL",
+        "MEAS",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BURM",
+        "CORE",
+        "GON",
+        "INAS",
+        "IRMG",
+        "MEAS",
+        "OCDV",
+        "PEMT",
+        "RLMT",
+        "SCTY",
+        "STPL"
+      ]
+    },
+    {
+      "id": "information_security_manager_associate_pdp",
+      "title": "Associate Information Security Manager",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "SCTY",
+        "GON",
+        "BURM",
+        "IRMG",
+        "INAS",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "OCDV",
+        "STPL",
+        "MEAS",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BURM",
+        "CORE",
+        "GON",
+        "INAS",
+        "IRMG",
+        "MEAS",
+        "OCDV",
+        "PEMT",
+        "RLMT",
+        "SCTY",
+        "STPL"
+      ]
+    },
+    {
+      "id": "information_security_manager_mid_pdp",
+      "title": "Mid Information Security Manager",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "SCTY",
+        "GON",
+        "BURM",
+        "IRMG",
+        "INAS",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "OCDV",
+        "STPL",
+        "MEAS",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BURM",
+        "CORE",
+        "GON",
+        "INAS",
+        "IRMG",
+        "MEAS",
+        "OCDV",
+        "PEMT",
+        "RLMT",
+        "SCTY",
+        "STPL"
+      ]
+    },
+    {
+      "id": "information_security_manager_senior_pdp",
+      "title": "Senior Information Security Manager",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "SCTY",
+        "GON",
+        "BURM",
+        "IRMG",
+        "INAS",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "OCDV",
+        "STPL",
+        "MEAS",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BURM",
+        "CORE",
+        "GON",
+        "INAS",
+        "IRMG",
+        "MEAS",
+        "OCDV",
+        "PEMT",
+        "RLMT",
+        "SCTY",
+        "STPL"
+      ]
+    },
+    {
+      "id": "information_security_manager_lead_pdp",
+      "title": "Lead Information Security Manager",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "SCTY",
+        "GON",
+        "BURM",
+        "IRMG",
+        "INAS",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "OCDV",
+        "STPL",
+        "MEAS",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BURM",
+        "CORE",
+        "GON",
+        "INAS",
+        "IRMG",
+        "MEAS",
+        "OCDV",
+        "PEMT",
+        "RLMT",
+        "SCTY",
+        "STPL"
+      ]
+    },
+    {
+      "id": "information_security_manager_principal_pdp",
+      "title": "Principal Information Security Manager",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "SCTY",
+        "GON",
+        "BURM",
+        "IRMG",
+        "INAS",
+        "RLMT"
+      ],
+      "specialismSkills": [
+        "OCDV",
+        "STPL",
+        "MEAS",
+        "PEMT"
+      ],
+      "allSkills": [
+        "BURM",
+        "CORE",
+        "GON",
+        "INAS",
+        "IRMG",
+        "MEAS",
+        "OCDV",
+        "PEMT",
+        "RLMT",
+        "SCTY",
+        "STPL"
+      ]
+    },
+    {
+      "id": "cyber_security_technician_academy_pdp",
+      "title": "Academy Cyber Security Technician",
+      "level": 1,
+      "coreSkills": [
+        "CORE",
+        "SCAD",
+        "ITOP",
+        "USUP",
+        "NTAS",
+        "SYSP",
+        "SCTY",
+        "ASMG",
+        "SUPP",
+        "ITMG"
+      ],
+      "specialismSkills": [
+        "MEAS",
+        "TECH",
+        "KNOW",
+        "PORT",
+        "HSIN",
+        "PBMG",
+        "DCMA",
+        "RLMT",
+        "BURM",
+        "PENT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ASMG",
+        "BURM",
+        "CORE",
+        "DCMA",
+        "HSIN",
+        "ITMG",
+        "ITOP",
+        "KNOW",
+        "MEAS",
+        "NTAS",
+        "PBMG",
+        "PEMT",
+        "PENT",
+        "PORT",
+        "RLMT",
+        "SCAD",
+        "SCTY",
+        "SUPP",
+        "SYSP",
+        "TECH",
+        "USUP"
+      ]
+    },
+    {
+      "id": "cyber_security_technician_associate_pdp",
+      "title": "Associate Cyber Security Technician",
+      "level": 2,
+      "coreSkills": [
+        "CORE",
+        "SCAD",
+        "ITOP",
+        "USUP",
+        "NTAS",
+        "SYSP",
+        "SCTY",
+        "ASMG",
+        "SUPP",
+        "ITMG"
+      ],
+      "specialismSkills": [
+        "MEAS",
+        "TECH",
+        "KNOW",
+        "PORT",
+        "HSIN",
+        "PBMG",
+        "DCMA",
+        "RLMT",
+        "BURM",
+        "PENT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ASMG",
+        "BURM",
+        "CORE",
+        "DCMA",
+        "HSIN",
+        "ITMG",
+        "ITOP",
+        "KNOW",
+        "MEAS",
+        "NTAS",
+        "PBMG",
+        "PEMT",
+        "PENT",
+        "PORT",
+        "RLMT",
+        "SCAD",
+        "SCTY",
+        "SUPP",
+        "SYSP",
+        "TECH",
+        "USUP"
+      ]
+    },
+    {
+      "id": "cyber_security_technician_mid_pdp",
+      "title": "Mid Cyber Security Technician",
+      "level": 3,
+      "coreSkills": [
+        "CORE",
+        "SCAD",
+        "ITOP",
+        "USUP",
+        "NTAS",
+        "SYSP",
+        "SCTY",
+        "ASMG",
+        "SUPP",
+        "ITMG"
+      ],
+      "specialismSkills": [
+        "MEAS",
+        "TECH",
+        "KNOW",
+        "PORT",
+        "HSIN",
+        "PBMG",
+        "DCMA",
+        "RLMT",
+        "BURM",
+        "PENT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ASMG",
+        "BURM",
+        "CORE",
+        "DCMA",
+        "HSIN",
+        "ITMG",
+        "ITOP",
+        "KNOW",
+        "MEAS",
+        "NTAS",
+        "PBMG",
+        "PEMT",
+        "PENT",
+        "PORT",
+        "RLMT",
+        "SCAD",
+        "SCTY",
+        "SUPP",
+        "SYSP",
+        "TECH",
+        "USUP"
+      ]
+    },
+    {
+      "id": "cyber_security_technician_senior_pdp",
+      "title": "Senior Cyber Security Technician",
+      "level": 4,
+      "coreSkills": [
+        "CORE",
+        "SCAD",
+        "ITOP",
+        "USUP",
+        "NTAS",
+        "SYSP",
+        "SCTY",
+        "ASMG",
+        "SUPP",
+        "ITMG"
+      ],
+      "specialismSkills": [
+        "MEAS",
+        "TECH",
+        "KNOW",
+        "PORT",
+        "HSIN",
+        "PBMG",
+        "DCMA",
+        "RLMT",
+        "BURM",
+        "PENT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ASMG",
+        "BURM",
+        "CORE",
+        "DCMA",
+        "HSIN",
+        "ITMG",
+        "ITOP",
+        "KNOW",
+        "MEAS",
+        "NTAS",
+        "PBMG",
+        "PEMT",
+        "PENT",
+        "PORT",
+        "RLMT",
+        "SCAD",
+        "SCTY",
+        "SUPP",
+        "SYSP",
+        "TECH",
+        "USUP"
+      ]
+    },
+    {
+      "id": "cyber_security_technician_lead_pdp",
+      "title": "Lead Cyber Security Technician",
+      "level": 5,
+      "coreSkills": [
+        "CORE",
+        "SCAD",
+        "ITOP",
+        "USUP",
+        "NTAS",
+        "SYSP",
+        "SCTY",
+        "ASMG",
+        "SUPP",
+        "ITMG"
+      ],
+      "specialismSkills": [
+        "MEAS",
+        "TECH",
+        "KNOW",
+        "PORT",
+        "HSIN",
+        "PBMG",
+        "DCMA",
+        "RLMT",
+        "BURM",
+        "PENT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ASMG",
+        "BURM",
+        "CORE",
+        "DCMA",
+        "HSIN",
+        "ITMG",
+        "ITOP",
+        "KNOW",
+        "MEAS",
+        "NTAS",
+        "PBMG",
+        "PEMT",
+        "PENT",
+        "PORT",
+        "RLMT",
+        "SCAD",
+        "SCTY",
+        "SUPP",
+        "SYSP",
+        "TECH",
+        "USUP"
+      ]
+    },
+    {
+      "id": "cyber_security_technician_principal_pdp",
+      "title": "Principal Cyber Security Technician",
+      "level": 6,
+      "coreSkills": [
+        "CORE",
+        "SCAD",
+        "ITOP",
+        "USUP",
+        "NTAS",
+        "SYSP",
+        "SCTY",
+        "ASMG",
+        "SUPP",
+        "ITMG"
+      ],
+      "specialismSkills": [
+        "MEAS",
+        "TECH",
+        "KNOW",
+        "PORT",
+        "HSIN",
+        "PBMG",
+        "DCMA",
+        "RLMT",
+        "BURM",
+        "PENT",
+        "PEMT"
+      ],
+      "allSkills": [
+        "ASMG",
+        "BURM",
+        "CORE",
+        "DCMA",
+        "HSIN",
+        "ITMG",
+        "ITOP",
+        "KNOW",
+        "MEAS",
+        "NTAS",
+        "PBMG",
+        "PEMT",
+        "PENT",
+        "PORT",
+        "RLMT",
+        "SCAD",
+        "SCTY",
+        "SUPP",
+        "SYSP",
+        "TECH",
+        "USUP"
+      ]
+    }
+  ]
+}

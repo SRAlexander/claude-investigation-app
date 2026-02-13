@@ -58,3 +58,19 @@
     }
   }
 }
+
+.level-filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+
+  .govuk-heading-s {
+    margin-bottom: 0;
+  }
+
+  .level-filter-toggle {
+    font-size: 0.875rem;
+    padding: 0.5rem 1rem;
+  }
+}

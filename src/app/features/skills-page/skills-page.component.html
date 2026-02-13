@@ -1,0 +1,62 @@
+<div class="govuk-width-container">
+  <!-- Role banner -->
+  <div class="role-banner">
+    <div class="govuk-notification-banner" role="region" aria-labelledby="role-banner-title">
+      <div class="govuk-notification-banner__header">
+        <h2 class="govuk-notification-banner__title" id="role-banner-title">
+          Target Role
+        </h2>
+      </div>
+      <div class="govuk-notification-banner__content">
+        <!-- Role selected -->
+        <ng-container *ngIf="roleService.getSelectedRole() as selectedRole; else noRole">
+          <p class="govuk-notification-banner__heading">
+            {{ selectedRole.title }} (Level {{ selectedRole.level }})
+          </p>
+          <div class="govuk-button-group govuk-!-margin-top-2">
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="exportProgress()">
+              Export progress
+            </button>
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="viewAnalytics()">
+              View analytics
+            </button>
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="changeRole()">
+              Change role
+            </button>
+          </div>
+        </ng-container>
+
+        <!-- No role selected -->
+        <ng-template #noRole>
+          <p class="govuk-notification-banner__heading">
+            No role selected
+          </p>
+          <p class="govuk-body">Select a target role to filter skills and track your progress.</p>
+          <div class="govuk-button-group govuk-!-margin-top-2">
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="exportProgress()">
+              Export progress
+            </button>
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="viewAnalytics()">
+              View analytics
+            </button>
+            <button type="button" class="govuk-button govuk-button--secondary" (click)="changeRole()">
+              Select a role
+            </button>
+          </div>
+        </ng-template>
+      </div>
+    </div>
+  </div>
+
+  <div class="app-masthead">
+    <h1 class="govuk-heading-xl govuk-!-margin-bottom-2">Career Skill Tracker</h1>
+    <p class="govuk-body-l">Track your professional development with the Skills Framework for the Information Age (SFIA)</p>
+  </div>
+
+  <main class="govuk-main-wrapper" id="main-content" role="main">
+    <app-filters></app-filters>
+    <app-skill-list></app-skill-list>
+  </main>
+</div>
+
+<app-footer></app-footer>

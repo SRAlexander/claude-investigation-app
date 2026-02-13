@@ -1,0 +1,60 @@
+.setup-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+
+  @media (min-width: 40.0625em) {
+    padding: 3rem 2rem;
+  }
+}
+
+.setup-step {
+  background-color: govuk-colour('light-grey');
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-left: 4px solid govuk-colour('blue');
+
+  @media (max-width: 40.0625em) {
+    padding: 1.5rem;
+  }
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: govuk-colour('blue');
+  color: govuk-colour('white');
+  border-radius: 50%;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.govuk-notification-banner,
+.govuk-error-summary {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 40.0625em) {
+  .govuk-button-group {
+    flex-direction: column;
+    gap: 0.5rem;
+
+    .govuk-button {
+      width: 100%;
+    }
+  }
+}

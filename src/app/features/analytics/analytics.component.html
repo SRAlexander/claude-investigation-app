@@ -1,0 +1,109 @@
+<div class="govuk-width-container">
+  <main class="govuk-main-wrapper" id="main-content" role="main">
+
+    <!-- Header -->
+    <div class="analytics-header">
+      <h1 class="govuk-heading-xl">Skills Progress Analytics</h1>
+
+      <div class="govuk-button-group">
+        <button type="button" class="govuk-button govuk-button--secondary" (click)="goToSkills()">
+          Back to skills
+        </button>
+        <button type="button" class="govuk-button govuk-button--secondary" (click)="changeRole()">
+          Change role
+        </button>
+      </div>
+    </div>
+
+    <!-- Role and summary -->
+    <div class="role-summary">
+      <!-- Role selected -->
+      <div class="govuk-panel govuk-panel--confirmation" *ngIf="selectedRole() as role; else noRolePanel">
+        <h2 class="govuk-panel__title">{{ role.title }}</h2>
+        <div class="govuk-panel__body">
+          Level {{ role.level }}
+        </div>
+      </div>
+
+      <!-- No role selected -->
+      <ng-template #noRolePanel>
+        <div class="govuk-panel govuk-panel--confirmation">
+          <h2 class="govuk-panel__title">All Skills</h2>
+          <div class="govuk-panel__body">
+            Showing skills from current filter selection
+          </div>
+        </div>
+      </ng-template>
+    </div>
+
+    <!-- Progress summary -->
+    <div class="progress-summary govuk-!-margin-top-6">
+        <div class="stat-card">
+          <span class="stat-number">{{ acquiredSkills() }}</span>
+          <span class="stat-label">Skills Acquired</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">{{ totalSkills() - acquiredSkills() }}</span>
+          <span class="stat-label">Skills Remaining</span>
+        </div>
+        <div class="stat-card stat-card--highlight">
+          <span class="stat-number">{{ progressPercentage() }}%</span>
+          <span class="stat-label">Complete</span>
+        </div>
+      </div>
+
+      <!-- Overall progress bar -->
+      <div class="overall-progress govuk-!-margin-top-6">
+        <h2 class="govuk-heading-m">Overall Progress</h2>
+        <div class="progress-bar-container">
+          <div class="progress-bar" [style.width.%]="progressPercentage()">
+            <span class="progress-label">{{ progressPercentage() }}%</span>
+          </div>
+        </div>
+        <p class="govuk-body-s govuk-!-margin-top-2">
+          {{ acquiredSkills() }} of {{ totalSkills() }} skill{{ totalSkills() === 1 ? '' : 's' }} completed
+        </p>
+      </div>
+
+    <!-- Skills by category -->
+    <div class="skills-analytics govuk-!-margin-top-8">
+      <h2 class="govuk-heading-l">Skills Breakdown</h2>
+
+      <div *ngFor="let category of getSkillsByCategory() | keyvalue" class="category-section govuk-!-margin-bottom-8">
+        <h3 class="govuk-heading-m">{{ category.key }}</h3>
+
+        <div class="skills-list">
+          <div *ngFor="let skill of category.value" class="skill-row">
+            <div class="skill-info">
+              <div class="skill-name-container">
+                <span class="skill-name">{{ skill.name }}</span>
+                <span *ngIf="skill.skillType === 'core'" class="skill-badge skill-badge--core">Required</span>
+                <span *ngIf="skill.skillType === 'specialism'" class="skill-badge skill-badge--specialism">Specialism</span>
+              </div>
+              <span class="skill-code govuk-body-s">{{ skill.code }} - Level {{ skill.level }}</span>
+              <span *ngIf="skill.acquired && skill.dateAcquired" class="skill-date govuk-body-s">
+                Acquired: {{ formatDate(skill.dateAcquired) }}
+              </span>
+            </div>
+
+            <div class="skill-bar-container">
+              <div class="skill-bar"
+                   [class.skill-bar--acquired]="skill.acquired"
+                   [class.skill-bar--pending]="!skill.acquired">
+                <span class="skill-status">
+                  {{ skill.acquired ? 'Evidence provided' : 'No evidence provided' }}
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- No skills message -->
+    <div *ngIf="totalSkills() === 0" class="govuk-inset-text">
+      <p class="govuk-body">No skills found for this role.</p>
+    </div>
+
+  </main>
+</div>

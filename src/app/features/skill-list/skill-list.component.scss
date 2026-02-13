@@ -1,6 +1,37 @@
+.skill-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+
+  .govuk-heading-m {
+    margin-bottom: 0;
+  }
+}
+
+.skill-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+
+  &--core {
+    background-color: #d4351c;
+    color: #ffffff;
+  }
+
+  &--specialism {
+    background-color: #1d70b8;
+    color: #ffffff;
+  }
+}
+
 .skill-levels {
   padding-left: 1.5rem;
-  border-left: 4px solid govuk-colour('light-grey');
+  border-left: 4px solid #f3f2f1;
 }
 
 .govuk-checkboxes__hint {

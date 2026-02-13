@@ -1,8 +1,8 @@
-import { Component, OnInit, signal } from '@angular/core';
+import { Component, OnInit, signal, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { FilterService, SkillDefinitionService } from '../../core/services';
-import { Category, StatusFilter } from '../../core/models';
+import { StatusFilter } from '../../core/models';
 
 @Component({
   selector: 'app-filters',
@@ -11,44 +11,31 @@ import { Category, StatusFilter } from '../../core/models';
   styleUrl: './filters.component.scss'
 })
 export class FiltersComponent implements OnInit {
-  categories = signal<Category[]>([]);
   readonly levels = [1, 2, 3, 4, 5, 6, 7];
-  isExpanded = signal<boolean>(true); // Collapsed by default on mobile
+  isExpanded = signal<boolean>(true); // Filter panel expansion
+  isLevelFilterExpanded = signal<boolean>(false); // Level filter collapsed by default
 
   // Filter model for template binding
-  selectedCategory: string = '';
   selectedStatus: StatusFilter = StatusFilter.All;
 
   // Expose enum to template
   readonly StatusFilter = StatusFilter;
 
   constructor(
-    public filterService: FilterService,
-    private skillDefinitionService: SkillDefinitionService
+    public filterService: FilterService
   ) {}
 
   ngOnInit(): void {
-    this.loadCategories();
     this.initializeFilters();
   }
 
-  private loadCategories(): void {
-    // Skill definitions should already be loaded by SkillListComponent
-    this.categories.set(this.skillDefinitionService.getCategories());
-  }
-
   private initializeFilters(): void {
-    const categoryFilter = this.filterService.getCategoryFilter();
-    this.selectedCategory = categoryFilter || '';
     this.selectedStatus = this.filterService.getStatusFilter();
-  }
 
-  /**
-   * Handle category filter change
-   */
-  onCategoryChange(): void {
-    const categoryId = this.selectedCategory === '' ? null : this.selectedCategory;
-    this.filterService.setCategoryFilter(categoryId);
+    // Expand level filter if levels are selected
+    if (this.filterService.getLevelFilters().length > 0) {
+      this.isLevelFilterExpanded.set(true);
+    }
   }
 
   /**
@@ -70,7 +57,6 @@ export class FiltersComponent implements OnInit {
    */
   clearFilters(): void {
     this.filterService.clearFilters();
-    this.selectedCategory = '';
     this.selectedStatus = StatusFilter.All;
   }
 
@@ -93,5 +79,12 @@ export class FiltersComponent implements OnInit {
    */
   toggleExpanded(): void {
     this.isExpanded.update(value => !value);
+  }
+
+  /**
+   * Toggle level filter visibility
+   */
+  toggleLevelFilter(): void {
+    this.isLevelFilterExpanded.update(value => !value);
   }
 }

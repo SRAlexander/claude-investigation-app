@@ -1,0 +1,47 @@
+.role-banner {
+  margin-top: 1rem;
+
+  .govuk-notification-banner {
+    margin-bottom: 0;
+    border-color: govuk-colour('blue');
+  }
+}
+
+// App masthead
+.app-masthead {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  background-color: govuk-colour('light-grey');
+  margin-left: -1rem;
+  margin-right: -1rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-bottom: 2rem;
+
+  @media (min-width: 40.0625em) {
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .govuk-heading-xl {
+    margin-bottom: 0.5rem;
+  }
+
+  .govuk-body-l {
+    color: govuk-colour('dark-grey');
+    margin-bottom: 0;
+  }
+}
+
+// Responsive layout improvements
+.govuk-main-wrapper {
+  padding-bottom: 2rem;
+  padding-top: 0;
+
+  @media (max-width: 40.0625em) {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

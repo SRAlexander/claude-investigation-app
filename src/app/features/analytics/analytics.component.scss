@@ -1,0 +1,224 @@
+.analytics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+
+  @media (max-width: 40.0625em) {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .govuk-button-group {
+      width: 100%;
+    }
+  }
+}
+
+.role-summary {
+  .govuk-panel {
+    background-color: #1d70b8;
+  }
+}
+
+.progress-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background-color: #f3f2f1;
+  padding: 1.5rem;
+  border-left: 4px solid #1d70b8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  &--highlight {
+    background-color: #00703c;
+    border-left-color: #004d2a;
+    color: #ffffff;
+
+    .stat-number,
+    .stat-label {
+      color: #ffffff;
+    }
+  }
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1;
+  color: #1d70b8;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #505a5f;
+  margin-top: 0.5rem;
+}
+
+.overall-progress {
+  background-color: #f3f2f1;
+  padding: 2rem;
+  border-radius: 4px;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 40px;
+  background-color: #b1b4b6;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #00703c, #28a197);
+  transition: width 0.5s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 1rem;
+  min-width: 60px;
+}
+
+.progress-label {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.category-section {
+  background-color: #f3f2f1;
+  padding: 2rem;
+  border-left: 4px solid #1d70b8;
+
+  .govuk-heading-m {
+    margin-bottom: 1.5rem;
+  }
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.skill-row {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 4px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  @media (max-width: 40.0625em) {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+
+.skill-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.skill-name-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.skill-name {
+  font-weight: bold;
+  color: #0b0c0c;
+}
+
+.skill-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+
+  &--core {
+    background-color: #d4351c;
+    color: #ffffff;
+  }
+
+  &--specialism {
+    background-color: #1d70b8;
+    color: #ffffff;
+  }
+}
+
+.skill-code {
+  color: #505a5f;
+}
+
+.skill-date {
+  color: #00703c;
+  font-style: italic;
+}
+
+.skill-bar-container {
+  width: 100%;
+}
+
+.skill-bar {
+  height: 36px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+
+  &--acquired {
+    background-color: #00703c;
+    color: #ffffff;
+    border: 2px solid #004d2a;
+  }
+
+  &--pending {
+    background-color: #f3f2f1;
+    color: #505a5f;
+    border: 2px solid #b1b4b6;
+  }
+}
+
+.skill-status {
+  white-space: nowrap;
+}
+
+@media (max-width: 40.0625em) {
+  .progress-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+  }
+
+  .category-section {
+    padding: 1rem;
+  }
+
+  .skill-row {
+    padding: 0.75rem;
+  }
+}
