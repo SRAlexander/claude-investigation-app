@@ -1,0 +1,142 @@
+<div class="govuk-width-container">
+  <a href="#" class="govuk-back-link" (click)="goBack(); $event.preventDefault()">Back</a>
+
+  <h1 class="govuk-heading-xl govuk-!-margin-top-6">Technical Skills Tracker</h1>
+
+  <p class="govuk-body-l">
+    Rate your proficiency in technical skills using the SFIA 7-level scale
+  </p>
+
+  <!-- Loading state -->
+  <div *ngIf="isLoading()" class="govuk-!-padding-top-6 govuk-!-padding-bottom-6">
+    <p class="govuk-body">Loading technical skills...</p>
+  </div>
+
+  <!-- Error state -->
+  <div *ngIf="error()" class="govuk-error-summary" data-module="govuk-error-summary">
+    <div role="alert">
+      <h2 class="govuk-error-summary__title">There is a problem</h2>
+      <div class="govuk-error-summary__body">
+        <p class="govuk-body">{{ error() }}</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <div *ngIf="!isLoading() && !error()">
+    <!-- Statistics -->
+    <div class="govuk-panel govuk-!-margin-bottom-6">
+      <h2 class="govuk-heading-m">Your Progress</h2>
+      <p class="govuk-body">
+        <strong>{{ statistics().ratedSkills }}</strong> of <strong>{{ statistics().totalSkills }}</strong> skills rated
+        <span *ngIf="statistics().ratedSkills > 0">
+          | Average level: <strong>{{ statistics().averageLevel.toFixed(1) }}</strong>
+        </span>
+      </p>
+    </div>
+
+    <!-- Category tabs -->
+    <div class="govuk-tabs" data-module="govuk-tabs">
+      <h2 class="govuk-tabs__title">Skill Categories</h2>
+      <ul class="govuk-tabs__list">
+        <li *ngFor="let category of categories(); trackBy: trackByCategory"
+            class="govuk-tabs__list-item"
+            [class.govuk-tabs__list-item--selected]="selectedCategory() === category.id">
+          <a class="govuk-tabs__tab"
+             href="#"
+             (click)="selectCategory(category.id); $event.preventDefault()">
+            {{ category.name }}
+          </a>
+        </li>
+      </ul>
+
+      <!-- Selected category content -->
+      <div *ngIf="getCurrentCategory() as category" class="govuk-tabs__panel">
+        <h2 class="govuk-heading-l">{{ category.name }}</h2>
+        <p class="govuk-body">{{ category.description }}</p>
+
+        <!-- Skills list -->
+        <div class="skills-grid">
+          <div *ngFor="let skill of category.skills; trackBy: trackBySkill"
+               class="skill-card"
+               [class.skill-card--rated]="getSkillRating(skill.id) > 0">
+
+            <div class="skill-card__header">
+              <h3 class="govuk-heading-s govuk-!-margin-bottom-2">{{ skill.name }}</h3>
+              <span *ngIf="getSkillRating(skill.id) > 0"
+                    class="govuk-tag"
+                    [ngClass]="getRatingClass(getSkillRating(skill.id))">
+                Level {{ getSkillRating(skill.id) }}
+              </span>
+            </div>
+
+            <p class="govuk-body-s govuk-!-margin-bottom-3">{{ skill.description }}</p>
+
+            <!-- Rating controls -->
+            <div class="govuk-form-group">
+              <label class="govuk-label govuk-label--s" [for]="'rating-' + skill.id">
+                Your proficiency level
+              </label>
+              <div class="rating-buttons">
+                <button *ngFor="let level of proficiencyLevels(); trackBy: trackByLevel"
+                        type="button"
+                        class="rating-button"
+                        [class.rating-button--selected]="getSkillRating(skill.id) === level.level"
+                        [attr.aria-label]="level.name + ' (Level ' + level.level + ')'"
+                        [title]="level.name + ': ' + level.description"
+                        (click)="setRating(skill.id, level.level)">
+                  {{ level.level }}
+                </button>
+                <button *ngIf="getSkillRating(skill.id) > 0"
+                        type="button"
+                        class="govuk-button govuk-button--secondary govuk-button--small"
+                        (click)="clearRating(skill.id)">
+                  Clear
+                </button>
+              </div>
+              <div *ngIf="getSkillRating(skill.id) > 0" class="govuk-hint">
+                {{ getProficiencyDescription(getSkillRating(skill.id)) }}
+              </div>
+            </div>
+
+            <!-- Notes -->
+            <details *ngIf="getSkillRating(skill.id) > 0"
+                     class="govuk-details"
+                     [attr.open]="isSkillExpanded(skill.id) ? '' : null">
+              <summary class="govuk-details__summary"
+                       (click)="toggleSkill(skill.id); $event.preventDefault()">
+                <span class="govuk-details__summary-text">
+                  Add notes (optional)
+                </span>
+              </summary>
+              <div class="govuk-details__text">
+                <div class="govuk-form-group">
+                  <label class="govuk-label" [for]="'notes-' + skill.id">
+                    Notes about your experience
+                  </label>
+                  <textarea class="govuk-textarea"
+                            [id]="'notes-' + skill.id"
+                            rows="3"
+                            [value]="getSkillNotes(skill.id)"
+                            (blur)="updateNotes(skill.id, $any($event.target).value)"></textarea>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proficiency levels legend -->
+    <div class="govuk-inset-text govuk-!-margin-top-8">
+      <h3 class="govuk-heading-s">SFIA Proficiency Levels</h3>
+      <dl class="govuk-summary-list govuk-summary-list--no-border">
+        <div *ngFor="let level of proficiencyLevels(); trackBy: trackByLevel"
+             class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">Level {{ level.level }}: {{ level.name }}</dt>
+          <dd class="govuk-summary-list__value">{{ level.description }}</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</div>

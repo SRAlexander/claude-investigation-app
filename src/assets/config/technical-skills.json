@@ -1,0 +1,417 @@
+{
+  "categories": [
+    {
+      "id": "frontend",
+      "name": "Frontend Development",
+      "description": "Client-side technologies and frameworks for building user interfaces",
+      "skills": [
+        {
+          "id": "html-css",
+          "name": "HTML & CSS",
+          "description": "Semantic markup and styling fundamentals for web development"
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript (ES6+)",
+          "description": "Core JavaScript language features, async programming, and modern syntax"
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "description": "Typed superset of JavaScript for large-scale applications"
+        },
+        {
+          "id": "react",
+          "name": "React",
+          "description": "Component-based library for building dynamic user interfaces"
+        },
+        {
+          "id": "angular",
+          "name": "Angular",
+          "description": "Comprehensive framework for enterprise web applications"
+        },
+        {
+          "id": "vue",
+          "name": "Vue.js",
+          "description": "Progressive framework for building modern web interfaces"
+        },
+        {
+          "id": "nextjs",
+          "name": "Next.js",
+          "description": "React framework with server-side rendering and routing"
+        },
+        {
+          "id": "tailwind",
+          "name": "Tailwind CSS",
+          "description": "Utility-first CSS framework for rapid UI development"
+        },
+        {
+          "id": "responsive-design",
+          "name": "Responsive Design",
+          "description": "Creating adaptive layouts for multiple devices and screen sizes"
+        },
+        {
+          "id": "accessibility",
+          "name": "Web Accessibility (WCAG)",
+          "description": "Building inclusive interfaces following accessibility standards"
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "Backend Development",
+      "description": "Server-side technologies and API development",
+      "skills": [
+        {
+          "id": "nodejs",
+          "name": "Node.js",
+          "description": "JavaScript runtime for building scalable server applications"
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "description": "Versatile language for backend development and data processing"
+        },
+        {
+          "id": "java",
+          "name": "Java",
+          "description": "Enterprise-grade language for robust backend systems"
+        },
+        {
+          "id": "csharp",
+          "name": "C# / .NET",
+          "description": "Microsoft ecosystem for building enterprise applications"
+        },
+        {
+          "id": "go",
+          "name": "Go (Golang)",
+          "description": "Efficient language for concurrent and distributed systems"
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
+          "description": "Systems programming language with memory safety guarantees"
+        },
+        {
+          "id": "php",
+          "name": "PHP",
+          "description": "Server-side scripting for web application development"
+        },
+        {
+          "id": "rest-api",
+          "name": "REST API Design",
+          "description": "Designing and implementing RESTful web services"
+        },
+        {
+          "id": "graphql",
+          "name": "GraphQL",
+          "description": "Query language for APIs with flexible data fetching"
+        },
+        {
+          "id": "microservices",
+          "name": "Microservices Architecture",
+          "description": "Designing and building distributed service-based systems"
+        }
+      ]
+    },
+    {
+      "id": "database",
+      "name": "Database Technologies",
+      "description": "Data storage, management, and optimization",
+      "skills": [
+        {
+          "id": "sql",
+          "name": "SQL Fundamentals",
+          "description": "Structured Query Language for relational database operations"
+        },
+        {
+          "id": "postgresql",
+          "name": "PostgreSQL",
+          "description": "Advanced open-source relational database system"
+        },
+        {
+          "id": "mysql",
+          "name": "MySQL / MariaDB",
+          "description": "Popular relational database management system"
+        },
+        {
+          "id": "mongodb",
+          "name": "MongoDB",
+          "description": "Document-oriented NoSQL database for flexible schemas"
+        },
+        {
+          "id": "redis",
+          "name": "Redis",
+          "description": "In-memory data structure store for caching and real-time data"
+        },
+        {
+          "id": "dynamodb",
+          "name": "DynamoDB",
+          "description": "AWS managed NoSQL database for high-performance applications"
+        },
+        {
+          "id": "database-optimization",
+          "name": "Query Optimization",
+          "description": "Improving database performance through indexing and query tuning"
+        },
+        {
+          "id": "orm",
+          "name": "ORM Frameworks",
+          "description": "Object-Relational Mapping tools (TypeORM, Prisma, Sequelize)"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud & Infrastructure",
+      "description": "Cloud platforms and infrastructure management",
+      "skills": [
+        {
+          "id": "aws",
+          "name": "Amazon Web Services (AWS)",
+          "description": "Cloud computing platform with extensive service offerings"
+        },
+        {
+          "id": "azure",
+          "name": "Microsoft Azure",
+          "description": "Enterprise cloud platform with integrated Microsoft services"
+        },
+        {
+          "id": "gcp",
+          "name": "Google Cloud Platform (GCP)",
+          "description": "Google's cloud infrastructure and machine learning services"
+        },
+        {
+          "id": "docker",
+          "name": "Docker",
+          "description": "Containerization platform for consistent application deployment"
+        },
+        {
+          "id": "kubernetes",
+          "name": "Kubernetes",
+          "description": "Container orchestration for automated deployment and scaling"
+        },
+        {
+          "id": "terraform",
+          "name": "Terraform",
+          "description": "Infrastructure as Code tool for cloud resource provisioning"
+        },
+        {
+          "id": "serverless",
+          "name": "Serverless Computing",
+          "description": "Building applications with Lambda, Cloud Functions, or Azure Functions"
+        },
+        {
+          "id": "cdn",
+          "name": "Content Delivery Networks",
+          "description": "Distributed systems for efficient content delivery (CloudFront, Cloudflare)"
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "DevOps & Tools",
+      "description": "Development operations, CI/CD, and productivity tools",
+      "skills": [
+        {
+          "id": "git",
+          "name": "Git Version Control",
+          "description": "Distributed version control for source code management"
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "description": "CI/CD automation platform integrated with GitHub"
+        },
+        {
+          "id": "jenkins",
+          "name": "Jenkins",
+          "description": "Open-source automation server for CI/CD pipelines"
+        },
+        {
+          "id": "gitlab-ci",
+          "name": "GitLab CI/CD",
+          "description": "Integrated continuous integration and deployment platform"
+        },
+        {
+          "id": "monitoring",
+          "name": "Application Monitoring",
+          "description": "Tools for observability (Datadog, New Relic, Prometheus, Grafana)"
+        },
+        {
+          "id": "logging",
+          "name": "Logging & Debugging",
+          "description": "Centralized logging and troubleshooting (ELK Stack, Splunk)"
+        },
+        {
+          "id": "agile",
+          "name": "Agile Methodologies",
+          "description": "Scrum, Kanban, and iterative development practices"
+        },
+        {
+          "id": "linux",
+          "name": "Linux System Administration",
+          "description": "Command line proficiency and server management"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security & Authentication",
+      "description": "Application security and user authentication",
+      "skills": [
+        {
+          "id": "oauth",
+          "name": "OAuth 2.0",
+          "description": "Industry-standard protocol for authorization"
+        },
+        {
+          "id": "jwt",
+          "name": "JWT (JSON Web Tokens)",
+          "description": "Secure method for transmitting information between parties"
+        },
+        {
+          "id": "owasp",
+          "name": "OWASP Security Practices",
+          "description": "Understanding and mitigating top 10 web security vulnerabilities"
+        },
+        {
+          "id": "encryption",
+          "name": "Data Encryption",
+          "description": "Implementing encryption at rest and in transit"
+        },
+        {
+          "id": "ssl-tls",
+          "name": "SSL/TLS Configuration",
+          "description": "Securing communications with HTTPS and certificates"
+        },
+        {
+          "id": "security-testing",
+          "name": "Security Testing",
+          "description": "Penetration testing and vulnerability scanning"
+        },
+        {
+          "id": "gdpr",
+          "name": "Data Privacy & Compliance",
+          "description": "GDPR, CCPA, and data protection regulations"
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Testing & Quality Assurance",
+      "description": "Testing frameworks and quality practices",
+      "skills": [
+        {
+          "id": "unit-testing",
+          "name": "Unit Testing",
+          "description": "Testing individual components and functions in isolation"
+        },
+        {
+          "id": "integration-testing",
+          "name": "Integration Testing",
+          "description": "Testing interactions between system components"
+        },
+        {
+          "id": "e2e-testing",
+          "name": "End-to-End Testing",
+          "description": "Testing complete user workflows (Cypress, Playwright, Selenium)"
+        },
+        {
+          "id": "jest-vitest",
+          "name": "Jest / Vitest",
+          "description": "JavaScript testing frameworks for unit and integration tests"
+        },
+        {
+          "id": "tdd",
+          "name": "Test-Driven Development (TDD)",
+          "description": "Writing tests before implementation code"
+        },
+        {
+          "id": "performance-testing",
+          "name": "Performance Testing",
+          "description": "Load testing and performance optimization (JMeter, k6)"
+        },
+        {
+          "id": "code-quality",
+          "name": "Code Quality Tools",
+          "description": "Linting, formatting, and static analysis (ESLint, SonarQube)"
+        }
+      ]
+    },
+    {
+      "id": "emerging",
+      "name": "Emerging Technologies",
+      "description": "AI, machine learning, and modern development practices",
+      "skills": [
+        {
+          "id": "ai-tools",
+          "name": "AI Development Tools",
+          "description": "GitHub Copilot, ChatGPT for code generation and problem-solving"
+        },
+        {
+          "id": "machine-learning",
+          "name": "Machine Learning Basics",
+          "description": "Understanding ML concepts and integration (TensorFlow, PyTorch)"
+        },
+        {
+          "id": "web3",
+          "name": "Web3 & Blockchain",
+          "description": "Decentralized applications and smart contracts"
+        },
+        {
+          "id": "pwa",
+          "name": "Progressive Web Apps",
+          "description": "Building app-like experiences with web technologies"
+        },
+        {
+          "id": "websockets",
+          "name": "Real-time Communication",
+          "description": "WebSockets, Server-Sent Events, and real-time data streaming"
+        },
+        {
+          "id": "mobile-dev",
+          "name": "Mobile Development",
+          "description": "React Native, Flutter for cross-platform mobile apps"
+        }
+      ]
+    }
+  ],
+  "proficiencyLevels": [
+    {
+      "level": 1,
+      "name": "Awareness",
+      "description": "Basic understanding of concepts and terminology"
+    },
+    {
+      "level": 2,
+      "name": "Novice",
+      "description": "Can perform basic tasks with guidance and supervision"
+    },
+    {
+      "level": 3,
+      "name": "Intermediate",
+      "description": "Works independently on standard tasks with occasional guidance"
+    },
+    {
+      "level": 4,
+      "name": "Advanced",
+      "description": "Handles complex tasks independently and advises others"
+    },
+    {
+      "level": 5,
+      "name": "Expert",
+      "description": "Recognized authority, designs solutions, mentors others"
+    },
+    {
+      "level": 6,
+      "name": "Master",
+      "description": "Sets technical direction and standards across organization"
+    },
+    {
+      "level": 7,
+      "name": "Thought Leader",
+      "description": "Industry-recognized expert, shapes technology strategy"
+    }
+  ]
+}
